@@ -1821,7 +1821,7 @@
       "url": "https://www.linkedin.com/comm/jobs/view/4495266076/?trackingId=yQvNcgT%2FOOF%2FDrFtVeuMBw%3D%3D&refId=QoIHfJCRvaxqxqP1RA3QQA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BUhmP8Rc3SgqO0B1a6QblEg%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=0WHkNup1EiJcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4495266076_ssid_8461940610_fmid_q9jfse~mwzrbzh3~1v_crv_2&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4495266076_ssid_8461940610_fmid_q9jfse~mwzrbzh3~1v_crv_2-null-q9jfse~mwzrbzh3~1v-null-null&eid=q9jfse-mwzrbzh3-1v&otpToken=ZWUwOWVkZDlkM2E5NzE3MzhlMWUxN2I3NGYyZjI1ZTAyMzc3YmY3OGJiMWNiMTJhNWQ1ODM1MTg3ODM5MjA0ODllNDk1ODBhOTRjYmZmMzZjYjRiN2M1NTVmZTBkNzZhMmI2NDg2ZDE1YWE3YTUwMzFlMDEzMDMwMjA0ZjAxN2YwZGUzMWMzZTRmMzMzY2MzMzgsMiwx",
       "source": "LinkedIn",
       "status": "New",
-      "viewed": false,
+      "viewed": true,
       "dateAdded": "2026-11-30T17:51:43.559311+00:00",
       "notes": "",
       "enriched": true,
@@ -17388,5 +17388,5 @@
     }
   ],
   "lastRun": "2026-11-30T17:52:11.365793+00:00",
-  "savedAt": "2026-11-30T18:08:47.136Z"
+  "savedAt": "2026-11-30T18:08:55.889Z"
 }
