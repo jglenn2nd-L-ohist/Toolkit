@@ -1,6 +1,449 @@
 {
   "rejects": [
     {
+      "title": "Financial Analyst II",
+      "company": "Cox Enterprises",
+      "location": "",
+      "url": "https://builtin.com/job/financial-analyst-ii/12409013?i\ufffdea6fd3-1714-41e3-9718-644dd260d9a0&utm_campaign=job_preference_email_weekly&utm_medium=email&utm_source=ses&preference_ide538522-a60f-4476-a0e9-d96738215511/1/010101a22cfd04c8-faf82699-d7cd-4dcc-bd5c-74973bc3acc1-000000/up9oesFis_7kMNrUB2FbW5Loc4gG4",
+      "source": "Builtin",
+      "filter_reasons": [
+        "title_excluded:financial",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:14.173355+00:00"
+    },
+    {
+      "title": "Mondel\u0113z International SG10 - CSIRT Associate Analyst Hybrid and Remote Multiple Locations $97,300-$133,815",
+      "company": "See posting",
+      "location": "",
+      "url": "https://builtin.com/job/sg10-csirt-junior-analyst/12496447?i\ufffdea6fd3-1714-41e3-9718-644dd260d9a0&utm_campaign=job_preference_email_weekly&utm_medium=email&utm_source=ses&preference_ide538522-a60f-4476-a0e9-d96738215511/1/010101a22cfd04c8-faf82699-d7cd-4dcc-bd5c-74973bc3acc1-000000/sYkR2kkbf8WGUfnfjKYV76_EgOEG4",
+      "source": "Builtin",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:14.173441+00:00"
+    },
+    {
+      "title": "Technology Solution Center Analyst (9:00am- 6:00pm EST)",
+      "company": "PNC Bank",
+      "location": "",
+      "url": "https://builtin.com/job/technology-solution-center-analyst-9-00am-6-00pm-est/12450512?i\ufffdea6fd3-1714-41e3-9718-644dd260d9a0&utm_campaign=job_preference_email_weekly&utm_medium=email&utm_source=ses&preference_ide538522-a60f-4476-a0e9-d96738215511/1/010101a22cfd04c8-faf82699-d7cd-4dcc-bd5c-74973bc3acc1-000000/AXdyuLHzb0iUsDqC62FJZHHiPIMG4",
+      "source": "Builtin",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:14.173503+00:00"
+    },
+    {
+      "title": "Compensation Analyst I",
+      "company": "Affirm",
+      "location": "",
+      "url": "https://builtin.com/job/compensation-analyst-i/12448203?i\ufffdea6fd3-1714-41e3-9718-644dd260d9a0&utm_campaign=job_preference_email_weekly&utm_medium=email&utm_source=ses&preference_ide538522-a60f-4476-a0e9-d96738215511/1/010101a22cfd04c8-faf82699-d7cd-4dcc-bd5c-74973bc3acc1-000000/NDSKMFWDG6ADT51or9FBf3Hc5lgG4",
+      "source": "Builtin",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:14.173605+00:00"
+    },
+    {
+      "title": "Senior Healthcare Data Analyst, Provider Network - Kelsey Seybold, Pearland, TX",
+      "company": "Optum",
+      "location": "",
+      "url": "https://builtin.com/job/senior-healthcare-data-analyst-provider-network-kelsey-seybold-pearland-tx/12526105?i\ufffdea6fd3-1714-41e3-9718-644dd260d9a0&utm_campaign=job_preference_email_weekly&utm_medium=email&utm_source=ses&preference_id\ufffd8641d5-ac6d-463f-8e1a-0fffbfa79bce/1/010101a21e64446d-4138a457-e0d1-4654-a26a-bdb753195319-000000/VAhXBbms6WAQEnLHCNgzp8GRvNIG4",
+      "source": "Builtin",
+      "filter_reasons": [
+        "title_excluded:senior",
+        "healthcare:company"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:14.916227+00:00"
+    },
+    {
+      "title": "Staff Data Analyst, PLG",
+      "company": "Engine",
+      "location": "",
+      "url": "https://builtin.com/job/staff-data-analyst-plg/12476764?i\ufffdea6fd3-1714-41e3-9718-644dd260d9a0&utm_campaign=job_preference_email_weekly&utm_medium=email&utm_source=ses&preference_id\ufffd8641d5-ac6d-463f-8e1a-0fffbfa79bce/1/010101a21e64446d-4138a457-e0d1-4654-a26a-bdb753195319-000000/-RRpUd5lNqWfeZAiTLVeEYUbLdUG4",
+      "source": "Builtin",
+      "filter_reasons": [
+        "title_excluded:staff",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:14.916278+00:00"
+    },
+    {
+      "title": "Senior Manager Medical Insights, Data Analyst",
+      "company": "Pfizer",
+      "location": "",
+      "url": "https://builtin.com/job/senior-manager-medical-insights-data-analyst/12376070?i\ufffdea6fd3-1714-41e3-9718-644dd260d9a0&utm_campaign=job_preference_email_weekly&utm_medium=email&utm_source=ses&preference_id\ufffd8641d5-ac6d-463f-8e1a-0fffbfa79bce/1/010101a21e64446d-4138a457-e0d1-4654-a26a-bdb753195319-000000/IJfBZaXlnC9MQ2Xt29FgqvjHU0UG4",
+      "source": "Builtin",
+      "filter_reasons": [
+        "title_excluded:senior",
+        "healthcare:company",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:14.916359+00:00"
+    },
+    {
+      "title": "Sr. Incentive Compensation Data Analyst - Remote",
+      "company": "Optum",
+      "location": "",
+      "url": "https://builtin.com/job/sr-incentive-compensation-data-analyst-remote/12320199?i\ufffdea6fd3-1714-41e3-9718-644dd260d9a0&utm_campaign=job_preference_email_weekly&utm_medium=email&utm_source=ses&preference_id\ufffd8641d5-ac6d-463f-8e1a-0fffbfa79bce/1/010101a21e64446d-4138a457-e0d1-4654-a26a-bdb753195319-000000/ufSYK0jop5LmHog_oGzl_ak-9T4G4",
+      "source": "Builtin",
+      "filter_reasons": [
+        "title_excluded:sr.",
+        "healthcare:company",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:14.916410+00:00"
+    },
+    {
+      "title": "Summer Student - Risk Analytics and Reporting",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.linkedin.com/comm/jobs/view/4488080140/?trackingId\ufffdAtPN7r6pGHRQXbe5RIEQ%3D%3D&refId=zaj%2BeJLL%2FVkUBsgSnP99bA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3ByPR6v04RQnmGwpiRToKq0g%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=2MRtDP19yOKsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4488080140_ssid_8694209810_fmid_q9jfse~mx16rumn~p0_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4488080140_ssid_8694209810_fmid_q9jfse~mx16rumn~p0_crv_5-null-q9jfse~mx16rumn~p0-null-null&eid=q9jfse-mx16rumn-p0&otpToken=MmMxZDVjMjc5OGFjMDdjZDE1ZGY2MWYxMTE0ZDIxMzA4MTlmMDViNjAxMTliZjJjMGE1ZWJkOTBhMzM0NWE3Zjg3MmM1YzBkYjZiZGU5ZTE1ZGUxZmVlMTc4OTdmN2U4NDJlYmZjZTkxZjQ4MTQ2Y2E1Mzc5ZjJlNjc4ODIxOGJlZmUxYmZhZmRiYzA5MjI4NzYsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:risk",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:31.211990+00:00"
+    },
+    {
+      "title": "Summer Student - Investment Analytics",
+      "company": "Voya Investment Management",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4488078048/?trackingId=2S1xAyaLYE46VyRLVk5zng%3D%3D&refId=zaj%2BeJLL%2FVkUBsgSnP99bA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3ByPR6v04RQnmGwpiRToKq0g%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=2MRtDP19yOKsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4488078048_ssid_8694209810_fmid_q9jfse~mx16rumn~p0_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4488078048_ssid_8694209810_fmid_q9jfse~mx16rumn~p0_crv_5-null-q9jfse~mx16rumn~p0-null-null&eid=q9jfse-mx16rumn-p0&otpToken=MmMxZDVjMjc5OGFjMDdjZDE1ZGY2MWYxMTE0ZDIxMzA4MTlmMDViNjAxMTliZjJjMGE1ZWJkOTBhMzM0NWE3Zjg3MmM1YzBkYjZiZGU5ZTE1ZGUxZmVlMTc4OTdmN2U4NDJlYmZjZTkxZjQ4MTQ2Y2E1Mzc5ZjJlNjc4ODIxOGJlZmUxYmZhZmRiYzA5MjI4NzYsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:investment"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:31.212029+00:00"
+    },
+    {
+      "title": "ICQA Data Analyst",
+      "company": "Amazon",
+      "location": "Hollister, CA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4478724103/?trackingId=byeVLZSIksXySBFBvv3ndA%3D%3D&refId=WGB7noR9kk1mR5IBrmpGMg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BLMaI%2FsDUQE62awWsZNlzyw%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=0Z9hacREVGJIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4478724103_ssid_9107021378_fmid_q9jfse~mx0crkvm~2l_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4478724103_ssid_9107021378_fmid_q9jfse~mx0crkvm~2l_crv_5-null-q9jfse~mx0crkvm~2l-null-null&eid=q9jfse-mx0crkvm-2l&otpToken=ZGMxYTBhODkzODhiMTlhN2I5MjFiZTU4NWI1NDQ1M2Y1OTUzMzAzNGM0YTE5MGRmMTlkMWQ0NTAzZTBhYWYwMTFkOWIxZWU3YTNmYWIxMTYxN2M5MDgxMWU2NTBhODhlYTAxYzVkMTVmMGZkY2RjZDE5OGZiMDIzNTg1ZDE5MTEwZDY3ZWY2MmI2MDRjYjVjN2IsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "out_of_area:CA"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.274712+00:00"
+    },
+    {
+      "title": "CRB Operations Data Analyst",
+      "company": "Huntington National Bank",
+      "location": "Columbus, OH",
+      "url": "https://www.linkedin.com/comm/jobs/view/4495205668/?trackingId=8XzkAuGbfmdP1jKeHZg0VA%3D%3D&refId=WGB7noR9kk1mR5IBrmpGMg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BLMaI%2FsDUQE62awWsZNlzyw%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=0Z9hacREVGJIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4495205668_ssid_9107021378_fmid_q9jfse~mx0crkvm~2l_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4495205668_ssid_9107021378_fmid_q9jfse~mx0crkvm~2l_crv_5-null-q9jfse~mx0crkvm~2l-null-null&eid=q9jfse-mx0crkvm-2l&otpToken=ZGMxYTBhODkzODhiMTlhN2I5MjFiZTU4NWI1NDQ1M2Y1OTUzMzAzNGM0YTE5MGRmMTlkMWQ0NTAzZTBhYWYwMTFkOWIxZWU3YTNmYWIxMTYxN2M5MDgxMWU2NTBhODhlYTAxYzVkMTVmMGZkY2RjZDE5OGZiMDIzNTg1ZDE5MTEwZDY3ZWY2MmI2MDRjYjVjN2IsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "out_of_area:OH"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.274861+00:00"
+    },
+    {
+      "title": "Sr. Logistics Analyst, LM Sustainment",
+      "company": "The Home Depot",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4494028852/?trackingId=Q1ZaKYzZwONlBgvzCPt6DA%3D%3D&refId=WGB7noR9kk1mR5IBrmpGMg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BLMaI%2FsDUQE62awWsZNlzyw%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=0Z9hacREVGJIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4494028852_ssid_9107021378_fmid_q9jfse~mx0crkvm~2l_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4494028852_ssid_9107021378_fmid_q9jfse~mx0crkvm~2l_crv_5-null-q9jfse~mx0crkvm~2l-null-null&eid=q9jfse-mx0crkvm-2l&otpToken=ZGMxYTBhODkzODhiMTlhN2I5MjFiZTU4NWI1NDQ1M2Y1OTUzMzAzNGM0YTE5MGRmMTlkMWQ0NTAzZTBhYWYwMTFkOWIxZWU3YTNmYWIxMTYxN2M5MDgxMWU2NTBhODhlYTAxYzVkMTVmMGZkY2RjZDE5OGZiMDIzNTg1ZDE5MTEwZDY3ZWY2MmI2MDRjYjVjN2IsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:sr."
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.274898+00:00"
+    },
+    {
+      "title": "Healthcare Data & Business Intelligence",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.ziprecruiter.com/km/AAESuAhL54l35mPEDS8TDE7Xm2Y6nXlzD-8-m9_OIYtldsUPXLHUkijf27YmTmIdVPl0a7KU7SMq0H7205w04q0ekYK9WRw0-0su7_GM85XKAunLEyynJIjCcdKP9LW507KtZQVSoowsxPOwigbJe-vIgJhmdiMZZt4drQQJoNT0hVwuJzluX7QbTOgSLyfm1tO4OoNmiQ4HjxnnDP_s2erQBHt1hWmTocTU3P5hzVD9FzXxwxU57QySAR7pnvMzwfOqWtZWXywFLCuBcXMiBz6r36Jn7Mif4T4P2sQ5Duj9xUx3Zc6H5mAU6aPT-d9ys_jXbiOCdV3ClXBz_-rsVpg8PJUJB_QstCV3J-P9b5IdcACIwcUnN5loxNp1lB4ucJWglq3nTjn1nX-blQ?tsid\u00111000153&auth_token=5_1795802141_SwePQBSVdpdbTksJES-TPcYDRRAv1hsEV0BRtQiIXQw&contact_id\ufffdf05452&expires\u001796147741",
+      "source": "ZipRecruiter",
+      "filter_reasons": [
+        "healthcare:title",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.885603+00:00"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.ziprecruiter.com/km/AAG9eOYx8PBvW6c_-DMNdtLHG4DLa1buDBmQ6kE_BtyWdDs8qYPu_5Uv_FvS3U1oRvAkKxsYtvdycL-uejWLJAaK1RFx65DXQJfQSrDJ7RAGqr7DbP-Bjg1AQCPnZAu5BrOnTky-6oniYaOMCY9yXokObYwhLIheIKTxVfcd_-qJvyFqK1AmAYO02Lt9LKT4z6YeC7mrnYd2nqj7NDuY1M2G9zJUR2nOfz4n36EAuJtqsEytwqKHBmYcI4V9PBXauhe0Nabi4qO2UZc8w7imOzjjPDo-9IUe6Xv5h5MfhYtMC_VVM6QW_HQrqWFkL1Jin-2BWi66Qnim0emli6U9T8t9iktZUv_LpBnmsvz4_hkn40q4Qu8jQmC3tIpW82JtHAxF48tRmmaSn3DNpps?tsid\u00111000153&auth_token=5_1795802141_SwePQBSVdpdbTksJES-TPcYDRRAv1hsEV0BRtQiIXQw&contact_id\ufffdf05452&expires\u001796147741",
+      "source": "ZipRecruiter",
+      "filter_reasons": [
+        "title_excluded:senior",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.886033+00:00"
+    },
+    {
+      "title": "Business Process & Project Analyst",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.ziprecruiter.com/km/AAFM1Ak8U0tZn6c2o0dT3NFmNUR6ZJscm34shBw6HPQmnM-8xprStoXi3cjrmdIJ-PpE9-4qjeiPoh7LH6o3Si-WBpKExFCwdV2ZbhK1tAKmR_xu2eSY1zDW-SRh-rF-98-ofL-zW2RvCpAg_SvxxCkJVgZrMcM7OEQuhsaiAwYRcFg-FEP0egIV16mDD666Rpd_V0YH1x_Acum7lI3Zxu5YaObWsH4KTelQJS75iX-xnFJu63C33uECcsGt9pQETNq8lNMk1hLNYbNRUTlVWBDJsoaDO6qPfXyCLNizReJRggTiLFFQAyHFijlyFGP2-BAMLpr0yWPsw2EHPXYWJvjwn8c-4ZTwvl5Rz-RggzciPhAUhqFz-DN4VUT8hkfwJ1pLtNmTTxLlwdSbX7vNxtM?tsid\u00111000153&auth_token=5_1795802141_SwePQBSVdpdbTksJES-TPcYDRRAv1hsEV0BRtQiIXQw&contact_id\ufffdf05452&expires\u001796147741",
+      "source": "ZipRecruiter",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.886084+00:00"
+    },
+    {
+      "title": "Intern for Development Operations & Data Analytics",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.ziprecruiter.com/km/AAEsRcwpBPJH6EL11loy78eoHObw0LxUEkkh0V2FIkUrUyl0u9RabTqntNFxCckoidv3WJi7plg58g2Fm-AUKGr6q6ZF-DPwaQCvR4g_gXo7GGKfBXKfZFyEi9AZ8ePquVOL6is4noacfW3hZKjszOMSkosMcpfmNroJ378Oc0QP0-ODd4dfeYJxfifo6D6TQvG11r_MlRy_P1FhpbmlialEftQtXyMKYt78hXb9KFHoMecRgixa_k8xvgjZ8aGI2IBfEsMs-LzZgaFot52AnU3Ap0dKqwQdsorUnNoZQ18hl_3AAvqjcrayS_DDsDJ5oi9yTi_ZZs2BWc9SrlpcA-Vsrfy_BdW2GmbyK_FeHZRVzK6sfjqEt3IIXgMgOoEbtlPoeKqea6vcLI60rc0?tsid\u00111000153&auth_token=5_1795802141_SwePQBSVdpdbTksJES-TPcYDRRAv1hsEV0BRtQiIXQw&contact_id\ufffdf05452&expires\u001796147741",
+      "source": "ZipRecruiter",
+      "filter_reasons": [
+        "title_excluded:intern",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.886253+00:00"
+    },
+    {
+      "title": "Data Scientist - Anti-Money Laundering Analytics & Modeling",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.ziprecruiter.com/ekm/AAGrpDergdyeWlK6hM2jyScoNJzY8409J0t4KWu1hVl_KTdIX0KHEruCChNt8-VU_Ms4Qbb3VL1qDy0qlYdzFk5WAraN-nTjWQl8abFUjvyfrLiSlcsSIZg8_bxrvSR8n8GYbwNM2Cn1IB-k1_oOFx6ZhwVQ9H9ISKI4DpsAc525mOr69MSu53bH1JSXMujp9tzFtH17KXrNl7QEkc4u08pO21SCh_D4Xdr1zlVMMWhe5j3AHLn00lLv3sB0Pv52dZlZeZ9OHxtXWGvLLTCZn7XLLeVOOZKGQ5C_Az6eDGckNOdrShbJ4mcuucIkcPqCRWz-cflIQvpqmnbF21_eXqcHeDL4cimnEGZ-ecKP6NfAi2LZA_M0DUekXCW0hRgMa1lHeBcYzEwsdKSlWeApv2o?tsid\u00111000153&auth_token=5_1795802141_SwePQBSVdpdbTksJES-TPcYDRRAv1hsEV0BRtQiIXQw&contact_id\ufffdf05452&expires\u001796147741",
+      "source": "ZipRecruiter",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.886444+00:00"
+    },
+    {
+      "title": "Functional Analyst",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.ziprecruiter.com/km/AAFMnWpWryAaehMNr9WcW0DlXC2xbRPCLS7niwGRH8gla1O3drd8pdH-wXX0wZJ_upDxipDWAAAq2gh03waidoIZgMB0HwcNO0cpZ2xEXsxAV2hWirBigrdKS-z585K4tPsZ3yuVvHq9Wzay0QFUIC79SKubrhIuG_uxXUcZEtzm2BRHcC1Jo447npJYZfdYMTtObqcwW4g9ZznjSM7mvKOkK2KGDPsnK66spAGknDy0PxVfQAAhPCQfCwQCQR-XovMEVhDkH7qoiCg7QDi-8mhNoJc2hYuBNWb-3bvpXuzMTqOEcMifhhdG5n5WqD5vXHeEydQlaqJOBg5Z5ITWNe6Z4AFJL45dvVoeMufX0nRZGkF31z0NXLDX-17IPFLKhs4peXewU1If0I0u8C4?tsid\u00111000153&auth_token=5_1795802141_SwePQBSVdpdbTksJES-TPcYDRRAv1hsEV0BRtQiIXQw&contact_id\ufffdf05452&expires\u001796147741",
+      "source": "ZipRecruiter",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:32.886518+00:00"
+    },
+    {
+      "title": "Game Operations - Trading Analyst",
+      "company": "PrizePicks",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4460206567/?trackingId=rMdUGW2gB8j8l7%2F45PIhVA%3D%3D&refId=0REtdW3T6fOCQ58m23x6zQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BFNs%2FEizJSSWcgzR5J8Wb7A%3D%3D&midToken=AQEh9l5-mxCz-A&midSig\u00041AI6zd8yIYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4460206567_ssid_15324419412_fmid_q9jfse~mwzirbll~ey_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4460206567_ssid_15324419412_fmid_q9jfse~mwzirbll~ey_crv_5-null-q9jfse~mwzirbll~ey-null-null&eid=q9jfse-mwzirbll-ey&otpToken=MjgxZTkzNzg1YWIzODQyYWRiMDA4YzljMjBjODdiOTYyMDViMzFmMzE2NWMxMGFlYWU3OWNjZGM0MmE5Yjk3MTI2MTlhNzdmZTllOGE3NzUzNTE4YmVhYzBiYmUwNWQ2NDQ5MDY2MjI0YzExNWQyOTk3ZTdhMjZjODk1NDM1MjUzNDZiZjBkODljM2ZlMDIwNjIsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:36.688314+00:00"
+    },
+    {
+      "title": "Process Optimization Analyst",
+      "company": "W. R. Berkley Corporation",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4426373321/?trackingId=UWYniq09pLgwKZ6CvKyrzA%3D%3D&refId\u0016sIImFCZHUt5ndbIB%2B34A%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BzyV8yhZ9TbSlCuM0kX9ugA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=_Fx8wXKqMIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4426373321_ssid_8709018482_fmid_q9jfse~mx3g7xch~3m_crv_3&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4426373321_ssid_8709018482_fmid_q9jfse~mx3g7xch~3m_crv_3-null-q9jfse~mx3g7xch~3m-null-null&eid=q9jfse-mx3g7xch-3m&otpToken=NzY0YTg1Yzg1MzUwYWQ1YjY4MWEyZjdjNjdhYzdmN2JmYTM3YTE0YzU0OTYwYzQwYzk5ZjQ5YWU4ODJmZTdjYTA2ODhiYjg5NjQwN2VhYTI2MjE3ZjkzNTEyMGUxYmE4MmEyOGVkMGI4ZmE0YjFjYzM5NDY1YzI2YWEzYjZlYjRmNWM1OTc1YzRiMzcwNTlhMWMsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:37.039929+00:00"
+    },
+    {
+      "title": "Consultant, Data Modeling & Analytics Reporting - Bioindustrial",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.linkedin.com/comm/jobs/view/4486261653/?trackingId\ufffdeK42yogGTLLffKGOZXFg%3D%3D&refId\u0016sIImFCZHUt5ndbIB%2B34A%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BzyV8yhZ9TbSlCuM0kX9ugA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=_Fx8wXKqMIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4486261653_ssid_8709018482_fmid_q9jfse~mx3g7xch~3m_crv_3&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4486261653_ssid_8709018482_fmid_q9jfse~mx3g7xch~3m_crv_3-null-q9jfse~mx3g7xch~3m-null-null&eid=q9jfse-mx3g7xch-3m&otpToken=NzY0YTg1Yzg1MzUwYWQ1YjY4MWEyZjdjNjdhYzdmN2JmYTM3YTE0YzU0OTYwYzQwYzk5ZjQ5YWU4ODJmZTdjYTA2ODhiYjg5NjQwN2VhYTI2MjE3ZjkzNTEyMGUxYmE4MmEyOGVkMGI4ZmE0YjFjYzM5NDY1YzI2YWEzYjZlYjRmNWM1OTc1YzRiMzcwNTlhMWMsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:37.040140+00:00"
+    },
+    {
+      "title": "Risk Analyst",
+      "company": "Invesco",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4463132485/?trackingId=4RtF13bVxf0GftqNfanhaQ%3D%3D&refId=Zgl1CW9yAHSxee%2FCpm8%2FxA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BmZc4dd%2BZRq%2B75cVAi5m%2B5A%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=2q3_DXibmGMsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4463132485_ssid_8694211818_fmid_q9jfse~mx37naam~f_crv_3&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4463132485_ssid_8694211818_fmid_q9jfse~mx37naam~f_crv_3-null-q9jfse~mx37naam~f-null-null&eid=q9jfse-mx37naam-f&otpToken=NjA5M2NlNGY5YWZiMTZjZjZkNjNkMWMxZDJlNTVlYmExNjk4YTQzOTc4M2MwNWM3ZWE0YWRmZTVlYjI4MmY2YWY0ZTBkNGEyN2ZhMGUyYzM0NzgwMGRlOWJiMWY2N2UxMjViNmM1OGNjMDczZGNkYjg0YmNiYTVhOWM3OWMyMDRkZWNmMGI3MTc1MjUxMGUyMWMsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:risk"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:38.273323+00:00"
+    },
+    {
+      "title": "Accounting Analyst - Disbursement Management and Control",
+      "company": "Boston Consulting Group (BCG)",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4479186208/?trackingId\ufffdilvWgUQ81QYQ0q1oo5Ew%3D%3D&refId=Zgl1CW9yAHSxee%2FCpm8%2FxA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BmZc4dd%2BZRq%2B75cVAi5m%2B5A%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=2q3_DXibmGMsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4479186208_ssid_8694211818_fmid_q9jfse~mx37naam~f_crv_3&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4479186208_ssid_8694211818_fmid_q9jfse~mx37naam~f_crv_3-null-q9jfse~mx37naam~f-null-null&eid=q9jfse-mx37naam-f&otpToken=NjA5M2NlNGY5YWZiMTZjZjZkNjNkMWMxZDJlNTVlYmExNjk4YTQzOTc4M2MwNWM3ZWE0YWRmZTVlYjI4MmY2YWY0ZTBkNGEyN2ZhMGUyYzM0NzgwMGRlOWJiMWY2N2UxMjViNmM1OGNjMDczZGNkYjg0YmNiYTVhOWM3OWMyMDRkZWNmMGI3MTc1MjUxMGUyMWMsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:accounting"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:38.273369+00:00"
+    },
+    {
+      "title": "Sourcing Analyst",
+      "company": "Georgia-Pacific LLC",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4471407173/?trackingId=wY8BNIzjiioYBIO42DVw1Q%3D%3D&refId=pdg54NvW2771XS6bJllzTQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Bn9tef%2BJFTqu%2BNOVKK%2BMWzA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig0Di4GoF4OMsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4471407173_ssid_15324419412_fmid_q9jfse~mx33czhy~db_crv_2&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4471407173_ssid_15324419412_fmid_q9jfse~mx33czhy~db_crv_2-null-q9jfse~mx33czhy~db-null-null&eid=q9jfse-mx33czhy-db&otpToken=MjM0YTk2ZmIzMjNkNzMwMjM4YzExM2U0NmUwNDkwZDQ2MTU4ZjZmZGU4OTg2ZThjMmRjMWVlMThkMTBlZWJhMzQwYmY1MDBkOThmOWRiZjJmMzllY2Y3ZjkyODc1NGQ2NzdjNTRjOGNkODE1ZDEzZDJjYjdjMjQ3MmQ0YzY0NjIyYmE0NjViYWE1Mjg0NjNlODIsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:sourcing"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:38.576794+00:00"
+    },
+    {
+      "title": "Channel Delivery Analyst",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.linkedin.com/comm/jobs/view/4489858332/?trackingId=fGC3bm59mARgUwKThL%2BWkw%3D%3D&refId=GaWicOkE2mvjbFq7x6KA3g%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B2B%2Fm5vFMTeGr0sf0df%2FkWA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=3knpM6LCV2Mcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4489858332_ssid_8709018482_fmid_q9jfse~mx2usbuf~nn_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4489858332_ssid_8709018482_fmid_q9jfse~mx2usbuf~nn_crv_7-null-q9jfse~mx2usbuf~nn-null-null&eid=q9jfse-mx2usbuf-nn&otpToken=NjRiMmJkN2Y0ZmNiMzNkYTFhYjhmYWQyZGM1NjA2ZjIxNTAzMTMxOWZkNDI4ODUwMzkyNjNjYTZkY2NhYWRiYjk0NWFlNmQxYjNjNTc4ODQ3YzZlN2Q5MmRlNmEzNDk3ZTc4M2YyZGU0MTQ0YWNlZTllNGNiOWQ2OTAzZGRkYjYwNDQ4MDY5MWNkYmRjN2RhYTgsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:39.290369+00:00"
+    },
+    {
+      "title": "Staff Business Data Analyst - Quality Management System",
+      "company": "Intuit",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4480324222/?trackingId=kQgItl%2FOThpidMClt2qJAw%3D%3D&refId=hKJUzJ3yUvcJ53nUKtKvPA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B%2BF9aGxzVQBWvwddfWwVJSA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=0Gfjz98nvYLIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4480324222_ssid_8758102954_fmid_q9jfse~mx2j536s~p1_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4480324222_ssid_8758102954_fmid_q9jfse~mx2j536s~p1_crv_7-null-q9jfse~mx2j536s~p1-null-null&eid=q9jfse-mx2j536s-p1&otpToken=NTIxNzFlODFjODVjNzVkNWVlZGViMzA5NTE4ZGRhMGM3ZmY3ZGExNTU4MmU2NmNlMmNmNTQ0MjgwZTRmODJkZmEwOGEyYzkxOGU5MmI5MzhkODc0MTdkNmFlZjUxZTRkNTM1NmIwNjM0MjAyNTNmYzczYTE2MzFmMjM3MWVjZjEwMjNmYjNlOGFjM2Q0ZDlmYjIsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:staff"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:39.982365+00:00"
+    },
+    {
+      "title": "Procurement Analytics, Data Infrastructure and Data Products Manager",
+      "company": "Georgia Power Company",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4442921408/?trackingId=TzLkMfVK55k2V3qehwA9tA%3D%3D&refId=uOLoSNkP67%2FxbhHQxwwXxA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Bb0uYb22ATzmEFmuUQoQ67w%3D%3D&midToken=AQEh9l5-mxCz-A&midSig\r0nW_D9vqLIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4442921408_ssid_9107021378_fmid_q9jfse~mx2hxcqs~1f_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4442921408_ssid_9107021378_fmid_q9jfse~mx2hxcqs~1f_crv_9-null-q9jfse~mx2hxcqs~1f-null-null&eid=q9jfse-mx2hxcqs-1f&otpToken=MDcyYTEyZTgxNTQ0YjllZmVlZGY5ZDBlOTMyZmVjNDBiMjExNjY3ZDNlYzMzNzIwY2Y3YjIwNDM2YTY0YjhkNzE5NzdlOWNkYmM1OWZiNDcyOTU5NWY5ZWZiMWRjZDdmMWE5YTlhMjFmNmNkNWE1Y2E4OTY1YjJiMmM0ZjhjMjcyZGYyNjFjZGE3Y2MyYjY3MDgsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:manager"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:40.287595+00:00"
+    },
+    {
+      "title": "Continuous Improvement and Data Analytics, Sr. Analyst",
+      "company": "Georgia Power Company",
+      "location": "",
+      "url": "https://www.linkedin.com/comm/jobs/view/4496015526/?trackingId=WZGulzG6tsUVLby9JV1Snw%3D%3D&refId=uOLoSNkP67%2FxbhHQxwwXxA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Bb0uYb22ATzmEFmuUQoQ67w%3D%3D&midToken=AQEh9l5-mxCz-A&midSig\r0nW_D9vqLIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4496015526_ssid_9107021378_fmid_q9jfse~mx2hxcqs~1f_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4496015526_ssid_9107021378_fmid_q9jfse~mx2hxcqs~1f_crv_9-null-q9jfse~mx2hxcqs~1f-null-null&eid=q9jfse-mx2hxcqs-1f&otpToken=MDcyYTEyZTgxNTQ0YjllZmVlZGY5ZDBlOTMyZmVjNDBiMjExNjY3ZDNlYzMzNzIwY2Y3YjIwNDM2YTY0YjhkNzE5NzdlOWNkYmM1OWZiNDcyOTU5NWY5ZWZiMWRjZDdmMWE5YTlhMjFmNmNkNWE1Y2E4OTY1YjJiMmM0ZjhjMjcyZGYyNjFjZGE3Y2MyYjY3MDgsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:sr.",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:40.287638+00:00"
+    },
+    {
+      "title": "Renewable Energy Analyst (Entry-Level)",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.linkedin.com/comm/jobs/view/4495844213/?trackingId=Si0ghKQTdejaBLzjvgZzXA%3D%3D&refId=sDFz9Ot7P%2B0t%2BUJAjle6Rw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BgoSmWI7dTKWA3Gs2RDS5Aw%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=1-IIT7ZdXGLsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4495844213_ssid_8797982178_fmid_q9jfse~mx29cqaw~sx_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4495844213_ssid_8797982178_fmid_q9jfse~mx29cqaw~sx_crv_6-null-q9jfse~mx29cqaw~sx-null-null&eid=q9jfse-mx29cqaw-sx&otpToken=YmJkZDU0NjZkODZhYjdjZTc4MTg0YTRhYzI1OTExOTUzMzNhODNjZTc1ZDIxNjg0ZTgwZDI5OWE5ZjJjNjdlMDJmMjAyYjU3YWMzZTZkZTRmZGE4NzgxZjMzYTBkODEyZDIyYTQ3NTUzOTg3OGVkMDI3NTM3YTNkMDBlNWYzMDc1ZWQyOWQ4OTczODU1MGQ5ZmMsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:41.769289+00:00"
+    },
+    {
+      "title": "HRIS Analyst",
+      "company": "Resolution Technologies, Inc.",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/comm/jobs/view/4483649354/?trackingId=iSB%2FheKlt3m13Hs6p1zGrQ%3D%3D&refId\ufffdfYTYpI0miAfZQwJCdd2Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BvthxQl1xRMW7IAikRe7x0A%3D%3D&midToken=AQEh9l5-mxCz-A&midSig\u0016sN0274w2Jsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4483649354_ssid_8709018482_fmid_q9jfse~mwzzwlzp~9p_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4483649354_ssid_8709018482_fmid_q9jfse~mwzzwlzp~9p_crv_8-null-q9jfse~mwzzwlzp~9p-null-null&eid=q9jfse-mwzzwlzp-9p&otpToken=YWNkOTAzZTU0Yjg4OTJhNTg5YThkNmI1ZDA4MDA5MzhhMjE5NmZkMjU4OTYyNDc1MDZmMjdiNGIwMTRiODYxMTM1MzBkMmM5MjUyZTUyMjJmZTNmNjhmYjg3OWM2MThmYzIzNmI4Zjk4NWVlNGFhYTBhOGEzMDc1MDM1ZDkwNDcyOWIyZTI1MGVmMTU1NjFkMWYsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:43.219329+00:00"
+    },
+    {
+      "title": "Data Analyst and Business Intelligence Intern",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.linkedin.com/comm/jobs/view/4469417087/?trackingIdlkIKr0PF9ikJyI%2BMR0WpA%3D%3D&refId=PeKsAKFQVGfQmAlEWXmS%2Bw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BcYVRGFf3TfiuOEltRG0jQw%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=0PhCnS4_GGIIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4469417087_ssid_8694211818_fmid_q9jfse~mwzeh0nf~gg_crv_4&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4469417087_ssid_8694211818_fmid_q9jfse~mwzeh0nf~gg_crv_4-null-q9jfse~mwzeh0nf~gg-null-null&eid=q9jfse-mwzeh0nf-gg&otpToken=YTUyMTYwNWNhODFmMmFkMTI0MTA3YzkyYzdiYmRiMDJlMjZkNjNjNDFhMjAxMTIwNzRmMzA0MTU2Nzg3NGFlMTU2NThlZTg1YzE1ZWJhY2VkMWJjMzUwY2ExMzRjZjk2Nzc5N2M5YTI1MWI4MDM1OTM1MmJlZTVjZjU0MTE4ZjBiN2ViZDBkNDI2MjA2MzNjMTgsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:intern",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:44.047502+00:00"
+    },
+    {
+      "title": "Operations Financial Analyst",
+      "company": "See posting",
+      "location": "",
+      "url": "https://www.linkedin.com/comm/jobs/view/4465155282/?trackingId=sZQf3qJslB32aZusnuRf5w%3D%3D&refId=PeKsAKFQVGfQmAlEWXmS%2Bw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BcYVRGFf3TfiuOEltRG0jQw%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=0PhCnS4_GGIIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4465155282_ssid_8694211818_fmid_q9jfse~mwzeh0nf~gg_crv_4&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4465155282_ssid_8694211818_fmid_q9jfse~mwzeh0nf~gg_crv_4-null-q9jfse~mwzeh0nf~gg-null-null&eid=q9jfse-mwzeh0nf-gg&otpToken=YTUyMTYwNWNhODFmMmFkMTI0MTA3YzkyYzdiYmRiMDJlMjZkNjNjNDFhMjAxMTIwNzRmMzA0MTU2Nzg3NGFlMTU2NThlZTg1YzE1ZWJhY2VkMWJjMzUwY2ExMzRjZjk2Nzc5N2M5YTI1MWI4MDM1OTM1MmJlZTVjZjU0MTE4ZjBiN2ViZDBkNDI2MjA2MzNjMTgsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_excluded:financial",
+        "location_unknown"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:44.047638+00:00"
+    },
+    {
+      "title": "Business Development and Reporting Analyst",
+      "company": "Orlando Health",
+      "location": "Orlando, FL",
+      "url": "https://www.linkedin.com/comm/jobs/view/4494948979/?trackingId=iisXKN3OHrjLzM19%2Bc8BCg%3D%3D&refId=KJ6f7H1SGGOf0S8VLppqhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BTNSuM10LQny3OKyxtI6IpA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig1CnaOWxsOIIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4494948979_ssid_8797982178_fmid_q9jfse~mwza6pag~kp_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4494948979_ssid_8797982178_fmid_q9jfse~mwza6pag~kp_crv_8-null-q9jfse~mwza6pag~kp-null-null&eid=q9jfse-mwza6pag-kp&otpToken=NTcyNzVhM2ZlOWQzYzFlNGUyMjY3Y2QyYTVmNTBiOGMzOTRhNzVhODkxYjFiY2ZiMDUyNzM4ZGVjZmVkMzUxM2RkOTU0MmNhMjYyNGYyMjk2YTQ5YjU4YjQ1MjQ0OGEwNTMyYmEzY2RkOGYxNDg3MTU4Y2Y1MzA5NzMyNjg1NGNkNzkxN2JlODdmYjFiZTU3Y2IsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "healthcare:company"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:44.346562+00:00"
+    },
+    {
+      "title": "Logistics Management Analyst - E2",
+      "company": "Lockheed Martin",
+      "location": "Orlando, FL",
+      "url": "https://www.linkedin.com/comm/jobs/view/4493427749/?trackingId=izXI3nTHD5apQKFt7HGGPg%3D%3D&refId=KJ6f7H1SGGOf0S8VLppqhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BTNSuM10LQny3OKyxtI6IpA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig1CnaOWxsOIIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4493427749_ssid_8797982178_fmid_q9jfse~mwza6pag~kp_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4493427749_ssid_8797982178_fmid_q9jfse~mwza6pag~kp_crv_8-null-q9jfse~mwza6pag~kp-null-null&eid=q9jfse-mwza6pag-kp&otpToken=NTcyNzVhM2ZlOWQzYzFlNGUyMjY3Y2QyYTVmNTBiOGMzOTRhNzVhODkxYjFiY2ZiMDUyNzM4ZGVjZmVkMzUxM2RkOTU0MmNhMjYyNGYyMjk2YTQ5YjU4YjQ1MjQ0OGEwNTMyYmEzY2RkOGYxNDg3MTU4Y2Y1MzA5NzMyNjg1NGNkNzkxN2JlODdmYjFiZTU3Y2IsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-11-30T17:51:44.346709+00:00"
+    },
+    {
       "title": "Business Support Analyst",
       "company": "Gleeds",
       "location": "Atlanta, GA",
@@ -17866,456 +18309,6 @@
       ],
       "filter_version": "2026-10-09.1",
       "dateAdded": "2026-11-27T15:04:01.091961+00:00"
-    },
-    {
-      "title": "Innovation Analyst",
-      "company": "EquiTrust Life Insurance Company",
-      "location": "Des Moines Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4486514434/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_unlisted",
-        "location_unknown"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.092264+00:00"
-    },
-    {
-      "title": "Consumer & Community Bank - Strategy, Associate",
-      "company": "JPMorganChase",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4479299087/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target",
-        "out_of_area:NY"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.093002+00:00"
-    },
-    {
-      "title": "Snr. Analyst, Development",
-      "company": "KFC",
-      "location": "Plano, TX",
-      "url": "https://www.linkedin.com/jobs/view/4459980818/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_unlisted"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.093332+00:00"
-    },
-    {
-      "title": "Senior Analyst, Strategic Finance",
-      "company": "ZoomInfo",
-      "location": "Bethesda, MD",
-      "url": "https://www.linkedin.com/jobs/view/4487502723/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "out_of_area:MD"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.093598+00:00"
-    },
-    {
-      "title": "Analyst, Strategy & Transformation",
-      "company": "Petco",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4479234626/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_unlisted",
-        "out_of_area:CA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.093811+00:00"
-    },
-    {
-      "title": "Senior Associate, Business Operations (growth-stage startup)",
-      "company": "Jerry",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4493838948/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "out_of_area:IL"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.094087+00:00"
-    },
-    {
-      "title": "Principal Strategy Analyst",
-      "company": "Rocketdyne",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4479107463/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:principal",
-        "remote_unverified"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.094322+00:00"
-    },
-    {
-      "title": "Strategy Analyst",
-      "company": "Tucson Electric Power",
-      "location": "Arizona, United States",
-      "url": "https://www.linkedin.com/jobs/view/4486794121/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "out_of_area:AZ"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.094578+00:00"
-    },
-    {
-      "title": "Market Intelligence Analyst",
-      "company": "Booz Allen Hamilton",
-      "location": "Belcamp, MD",
-      "url": "https://www.linkedin.com/jobs/view/4487794030/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_unlisted",
-        "out_of_area:MD"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.094895+00:00"
-    },
-    {
-      "title": "Strategy and Plans Analyst",
-      "company": "Booz Allen Hamilton",
-      "location": "Honolulu, HI",
-      "url": "https://www.linkedin.com/jobs/view/4487792091/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_unlisted",
-        "out_of_area:HI"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.095208+00:00"
-    },
-    {
-      "title": "Senior Financial Analyst, Amazon Music, Amazon Music Finance",
-      "company": "Amazon",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/4462095605/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "out_of_area:WA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.095528+00:00"
-    },
-    {
-      "title": "Senior Associate, Special Projects - Rolling Stock Program",
-      "company": "Metropolitan Transportation Authority",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4470051031/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "out_of_area:NY"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.095738+00:00"
-    },
-    {
-      "title": "Strategic Planner",
-      "company": "Vertiv",
-      "location": "Delaware, OH",
-      "url": "https://www.linkedin.com/jobs/view/4442726798/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target",
-        "out_of_area:DE,OH"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.096052+00:00"
-    },
-    {
-      "title": "Senior Strategic Analyst",
-      "company": "Motional",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4485870184/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "out_of_area:MA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.096323+00:00"
-    },
-    {
-      "title": "Senior Financial Analyst, Project Kuiper Finance",
-      "company": "Amazon",
-      "location": "Bellevue, WA",
-      "url": "https://www.linkedin.com/jobs/view/4479218948/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "out_of_area:WA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.096539+00:00"
-    },
-    {
-      "title": "Senior Analyst, Corporate Business Development",
-      "company": "Entegris",
-      "location": "Billerica, MA",
-      "url": "https://www.linkedin.com/jobs/view/4487772926/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "out_of_area:MA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.096744+00:00"
-    },
-    {
-      "title": "Strategic Projects Sr Analyst",
-      "company": "Norwegian Cruise Line Holdings Ltd.",
-      "location": "Miami, FL",
-      "url": "https://www.linkedin.com/jobs/view/4452462920/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:sr"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.096955+00:00"
-    },
-    {
-      "title": "Sr Analyst, Corporate Development",
-      "company": "PayPal",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4479873437/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:sr",
-        "out_of_area:NY"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.097260+00:00"
-    },
-    {
-      "title": "Senior Associate, Retention Strategy & Innovation",
-      "company": "Twin Health",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/4490151332/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "healthcare:company",
-        "remote_unverified"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.097465+00:00"
-    },
-    {
-      "title": "Principal Analyst, Sales Strategy & Operations",
-      "company": "Atlassian",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4479752873/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:principal",
-        "out_of_area:CA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.097652+00:00"
-    },
-    {
-      "title": "Commercial Card & Prepaid Card Fraud Strategy Associate",
-      "company": "Archer",
-      "location": "Tampa, FL",
-      "url": "https://www.linkedin.com/jobs/view/4486964296/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:fraud"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.097882+00:00"
-    },
-    {
-      "title": "Analyst / Associate, Corporate Development & Strategic Finance",
-      "company": "Clearwave",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/4493830827/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:finance"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.098177+00:00"
-    },
-    {
-      "title": "Strategic Business Analytics Advisor (Hybrid)",
-      "company": "Trinity Health",
-      "location": "Fresno, CA",
-      "url": "https://www.linkedin.com/jobs/view/4487700554/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_unlisted",
-        "healthcare:company",
-        "out_of_area:CA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.098476+00:00"
-    },
-    {
-      "title": "Strategy & Operations Associate",
-      "company": "Beyond Finance",
-      "location": "Chicago, IL",
-      "url": "https://www.linkedin.com/jobs/view/4243376341/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target",
-        "out_of_area:IL"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.098730+00:00"
-    },
-    {
-      "title": "Analyst, Solution Sales Strategy & Operations",
-      "company": "PTC",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4488044777/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_unlisted",
-        "out_of_area:MA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.099026+00:00"
-    },
-    {
-      "title": "Sales Strategy & Operations Analyst",
-      "company": "The RealReal",
-      "location": "Bellflower, CA",
-      "url": "https://www.linkedin.com/jobs/view/4485523987/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "out_of_area:CA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.099302+00:00"
-    },
-    {
-      "title": "Strategic Finance Analyst",
-      "company": "1stDibs",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4487536134/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:finance",
-        "out_of_area:NY"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.099626+00:00"
-    },
-    {
-      "title": "Associate, Business Operations and Strategy",
-      "company": "Google",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4495018785/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target",
-        "out_of_area:CA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.099876+00:00"
-    },
-    {
-      "title": "Bitcoin Mining Strategy, Associate",
-      "company": "Hut 8",
-      "location": "Miami, FL",
-      "url": "https://www.linkedin.com/jobs/view/4468916756/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.101423+00:00"
-    },
-    {
-      "title": "Infrastructure Business Operations Associate",
-      "company": "Cloudflare",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/4476663685/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target",
-        "out_of_area:TX (not Dallas/Houston)"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.101760+00:00"
-    },
-    {
-      "title": "Analyst, Power Supply Agreements",
-      "company": "Nscale",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471104432/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_unlisted",
-        "out_of_area:NY"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.102071+00:00"
-    },
-    {
-      "title": "Sr. Analyst, Strategic Materials Procurement",
-      "company": "Deckers Brands",
-      "location": "New York, United States",
-      "url": "https://www.linkedin.com/jobs/view/4469923879/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:sr.",
-        "out_of_area:NY"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.102348+00:00"
-    },
-    {
-      "title": "Corporate Development Associate",
-      "company": "Autodesk",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473213676/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target",
-        "out_of_area:CA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.102628+00:00"
-    },
-    {
-      "title": "Multifamily Capital Markets, Professional",
-      "company": "Freddie Mac",
-      "location": "McLean, VA",
-      "url": "https://www.linkedin.com/jobs/view/4469065716/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target",
-        "out_of_area:VA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:01.102913+00:00"
-    },
-    {
-      "title": "Senior Analytics Engineer - Retailer Growth",
-      "company": "Faire",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4469056782/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:senior",
-        "out_of_area:CA"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T15:04:06.012070+00:00"
     }
   ]
 }
