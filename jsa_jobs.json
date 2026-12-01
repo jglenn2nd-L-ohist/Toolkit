@@ -2055,7 +2055,7 @@
       "salary": "",
       "url": "https://www.linkedin.com/comm/jobs/view/4492979684/?trackingId=6ySByGDguBFYp32Evje9hg%3D%3D&refId=KJ6f7H1SGGOf0S8VLppqhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BTNSuM10LQny3OKyxtI6IpA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig1CnaOWxsOIIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4492979684_ssid_8797982178_fmid_q9jfse~mwza6pag~kp_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4492979684_ssid_8797982178_fmid_q9jfse~mwza6pag~kp_crv_8-null-q9jfse~mwza6pag~kp-null-null&eid=q9jfse-mwza6pag-kp&otpToken=NTcyNzVhM2ZlOWQzYzFlNGUyMjY3Y2QyYTVmNTBiOGMzOTRhNzVhODkxYjFiY2ZiMDUyNzM4ZGVjZmVkMzUxM2RkOTU0MmNhMjYyNGYyMjk2YTQ5YjU4YjQ1MjQ0OGEwNTMyYmEzY2RkOGYxNDg3MTU4Y2Y1MzA5NzMyNjg1NGNkNzkxN2JlODdmYjFiZTU3Y2IsMiwx",
       "source": "LinkedIn",
-      "status": "Review",
+      "status": "New",
       "viewed": true,
       "dateAdded": "2026-11-30T17:51:44.346499+00:00",
       "notes": "",
@@ -2065,7 +2065,8 @@
         "location_unknown"
       ],
       "loc_class": "unknown",
-      "filter_version": "2026-10-09.1"
+      "filter_version": "2026-10-09.1",
+      "reviewed_by_user": true
     },
     {
       "id": "1a21dbca4beROJf",
@@ -17655,5 +17656,5 @@
     }
   ],
   "lastRun": "2026-12-01T16:00:43.401607+00:00",
-  "savedAt": "2026-12-01T16:21:06.741Z"
+  "savedAt": "2026-12-01T16:21:18.089Z"
 }
