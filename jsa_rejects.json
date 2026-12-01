@@ -1,6 +1,32 @@
 {
   "rejects": [
     {
+      "title": "Clinical Operations and Analytics Consultant",
+      "company": "Cardinal Health",
+      "location": "United States",
+      "url": "https://www.linkedin.com/comm/jobs/view/4477732369/?trackingId=oqj4uZLhHhViqzR3WWEKpA%3D%3D&refId=tnMmNzjb8PbceX05XUpaoQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Bs%2Bt9%2BCkmTSGa8Kvh7ujAnQ%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=1W3ETRupj2NYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4477732369_ssid_9107021378_fmid_q9jfse~mx4rdfwi~mp_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4477732369_ssid_9107021378_fmid_q9jfse~mx4rdfwi~mp_crv_8-null-q9jfse~mx4rdfwi~mp-null-null&eid=q9jfse-mx4rdfwi-mp&otpToken=OWRiMTJhMjdkMmE1MGJiYWFkN2M5YTM2OWNiZTg1ZDlhNmY0NjlmODJjN2ExM2JlYWMyMGRkMDQzZGI0OTMwMjQyODQxZDQ5OTYwZTNlYTk2YjY4YTZjZTBhMGU2NmE3OTA3ZDRiYmJlMTM2Y2I4OTVhNGY2NGI0M2ZkZDM4OWFjNDMzMjkxN2MxYTAyMjM3NDgsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted",
+        "healthcare:company"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-12-01T16:00:35.326231+00:00"
+    },
+    {
+      "title": "Business Strategy Optimization Analyst",
+      "company": "Fifth Third Bank",
+      "location": "Cincinnati, OH",
+      "url": "https://www.linkedin.com/comm/jobs/view/4446451267/?trackingId=%2FU1PtF1G%2BwSDdOOkNppQoQ%3D%3D&refId=tnMmNzjb8PbceX05XUpaoQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Bs%2Bt9%2BCkmTSGa8Kvh7ujAnQ%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=1W3ETRupj2NYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4446451267_ssid_9107021378_fmid_q9jfse~mx4rdfwi~mp_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4446451267_ssid_9107021378_fmid_q9jfse~mx4rdfwi~mp_crv_8-null-q9jfse~mx4rdfwi~mp-null-null&eid=q9jfse-mx4rdfwi-mp&otpToken=OWRiMTJhMjdkMmE1MGJiYWFkN2M5YTM2OWNiZTg1ZDlhNmY0NjlmODJjN2ExM2JlYWMyMGRkMDQzZGI0OTMwMjQyODQxZDQ5OTYwZTNlYTk2YjY4YTZjZTBhMGU2NmE3OTA3ZDRiYmJlMTM2Y2I4OTVhNGY2NGI0M2ZkZDM4OWFjNDMzMjkxN2MxYTAyMjM3NDgsMiwx",
+      "source": "LinkedIn",
+      "filter_reasons": [
+        "title_unlisted",
+        "out_of_area:OH"
+      ],
+      "filter_version": "2026-10-09.1",
+      "dateAdded": "2026-12-01T16:00:35.326263+00:00"
+    },
+    {
       "title": "Learning & Compensation Analyst",
       "company": "Carnival Cruise Line",
       "location": "Miami, FL",
@@ -18432,30 +18458,6 @@
       ],
       "filter_version": "2026-10-09.1",
       "dateAdded": "2026-11-27T09:26:54.824535+00:00"
-    },
-    {
-      "title": "Payroll Analyst",
-      "company": "Intuit",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4487525202/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_excluded:payroll"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T09:26:54.824771+00:00"
-    },
-    {
-      "title": "Analytical Epidemiologist",
-      "company": "Booz Allen Hamilton",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/4487777637/",
-      "source": "LinkedIn",
-      "filter_reasons": [
-        "title_not_target"
-      ],
-      "filter_version": "2026-10-09.1",
-      "dateAdded": "2026-11-27T09:26:54.824954+00:00"
     }
   ]
 }
