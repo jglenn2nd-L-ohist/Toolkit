@@ -1710,7 +1710,7 @@
       "url": "https://www.linkedin.com/comm/jobs/view/4488721319/?trackingId�aKGjvSFQImCMNplEm35g%3D%3D&refId=tnMmNzjb8PbceX05XUpaoQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Bs%2Bt9%2BCkmTSGa8Kvh7ujAnQ%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=1W3ETRupj2NYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4488721319_ssid_9107021378_fmid_q9jfse~mx4rdfwi~mp_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4488721319_ssid_9107021378_fmid_q9jfse~mx4rdfwi~mp_crv_8-null-q9jfse~mx4rdfwi~mp-null-null&eid=q9jfse-mx4rdfwi-mp&otpToken=OWRiMTJhMjdkMmE1MGJiYWFkN2M5YTM2OWNiZTg1ZDlhNmY0NjlmODJjN2ExM2JlYWMyMGRkMDQzZGI0OTMwMjQyODQxZDQ5OTYwZTNlYTk2YjY4YTZjZTBhMGU2NmE3OTA3ZDRiYmJlMTM2Y2I4OTVhNGY2NGI0M2ZkZDM4OWFjNDMzMjkxN2MxYTAyMjM3NDgsMiwx",
       "source": "LinkedIn",
       "status": "Review",
-      "viewed": false,
+      "viewed": true,
       "dateAdded": "2026-12-01T16:00:35.326103+00:00",
       "notes": "",
       "via": "email",
@@ -17655,5 +17655,5 @@
     }
   ],
   "lastRun": "2026-12-01T16:00:43.401607+00:00",
-  "savedAt": "2026-12-01T16:11:13.898Z"
+  "savedAt": "2026-12-01T16:11:35.283Z"
 }
