@@ -1702,25 +1702,6 @@
   ],
   "jobs": [
     {
-      "id": "1a232561f1a49O-",
-      "company": "DSV",
-      "title": "Business Analyst, Inventory",
-      "location": "Lithia Springs, GA",
-      "salary": "",
-      "url": "https://www.linkedin.com/comm/jobs/view/4479393412/?trackingId=3MBk0e2OuXqTi82LrNf8nw%3D%3D&refId=%2BaLCb4wMUyPl%2BNyfmxkHdQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B%2F%2FrMTH5gTDOJ1U0LXwAY5w%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=1ngTUZ0lEWOcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4479393412_ssid_8709018482_fmid_q9jfse~mx4vns47~pc_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4479393412_ssid_8709018482_fmid_q9jfse~mx4vns47~pc_crv_9-null-q9jfse~mx4vns47~pc-null-null&eid=q9jfse-mx4vns47-pc&otpToken=ZmJmNzY2YjMyM2ZhYmNhZDhjMjY0NzM3ODY2YmM1YzEyZDQxZWYyNTNkNmUyOTAzMWY2OTM4ZDZhNjBhNDY4YzQ2Y2M0NjIxODJiMTg4OWExYTdkYTNkM2RhNjcwMjhjOWZjYTQ4NzdlYjQ4NDBmNTgzY2E3YjU3ZDM1MmZkN2RkNTIyNDZiZjVlNmY2NmJlZjQsMiwx",
-      "source": "LinkedIn",
-      "status": "New",
-      "viewed": true,
-      "dateAdded": "2026-12-01T16:00:34.586690+00:00",
-      "notes": "",
-      "enriched": true,
-      "via": "email",
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1"
-    },
-    {
       "id": "1a2325621feka17",
       "company": "See posting",
       "title": "Business Analyst, Customer Experience, Amazon Air, Amazon Air - Customer Experience",
@@ -9192,7 +9173,8 @@
     "https://www.linkedin.com/jobs/view/4495929573/",
     "https://www.linkedin.com/jobs/view/4496364557/",
     "https://www.linkedin.com/jobs/view/4421950852/",
-    "https://www.linkedin.com/jobs/view/4496389537/"
+    "https://www.linkedin.com/jobs/view/4496389537/",
+    "https://www.linkedin.com/comm/jobs/view/4479393412/?trackingId=3MBk0e2OuXqTi82LrNf8nw%3D%3D&refId=%2BaLCb4wMUyPl%2BNyfmxkHdQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B%2F%2FrMTH5gTDOJ1U0LXwAY5w%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=1ngTUZ0lEWOcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4479393412_ssid_8709018482_fmid_q9jfse~mx4vns47~pc_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4479393412_ssid_8709018482_fmid_q9jfse~mx4vns47~pc_crv_9-null-q9jfse~mx4vns47~pc-null-null&eid=q9jfse-mx4vns47-pc&otpToken=ZmJmNzY2YjMyM2ZhYmNhZDhjMjY0NzM3ODY2YmM1YzEyZDQxZWYyNTNkNmUyOTAzMWY2OTM4ZDZhNjBhNDY4YzQ2Y2M0NjIxODJiMTg4OWExYTdkYTNkM2RhNjcwMjhjOWZjYTQ4NzdlYjQ4NDBmNTgzY2E3YjU3ZDM1MmZkN2RkNTIyNDZiZjVlNmY2NmJlZjQsMiwx"
   ],
   "dismissedKeys": [
     {
@@ -17666,8 +17648,12 @@
     {
       "k": "vse aviation|associate supply chain business analyst usi5",
       "at": "2026-12-01T13:31:03.140Z"
+    },
+    {
+      "k": "dsv|business analyst inventory",
+      "at": "2026-12-01T16:11:13.898Z"
     }
   ],
   "lastRun": "2026-12-01T16:00:43.401607+00:00",
-  "savedAt": "2026-12-01T16:10:56.960Z"
+  "savedAt": "2026-12-01T16:11:13.898Z"
 }
