@@ -1957,7 +1957,7 @@
       "url": "https://www.ziprecruiter.com/km/AAGZ3C1eUqY1srqmM372vXl-5nLlW1U16XJZlJwU6NpTwyOh2elralocI_YS9DjYVLKwg_zigfw-nY1oO92AsIXEWwVtPXEKjvkhmVb4VkiJUXBJSHqsfloDw2fSBkE3YRViyRx4f7JxZfw3empDx9klhcNj-UMA4VxW9PppaNubPZWjtyDrAf7EPXf0b4OS0o1dPq6qYBNGUuqF7ROoKLZpWq9mvs8QDFxfWmbqpY0k3DujD5l5C6rd9lGSKsm0dm1tV1fGbUFHlHG_lEELm1rh9ckMvaOU8_SgJN0tBE_gvZU4D3nvp7BBHIS9kDjNYQOgyxGKJ2TGG5iWrTXBxwOwAUhEK5Tf_QOH--irVlLZV3Q3TOo27bbN_WO5_EFRZAEKZs7khIIuWt1rDdafBco?tsid\u00111000153&auth_token=5_1795802141_SwePQBSVdpdbTksJES-TPcYDRRAv1hsEV0BRtQiIXQw&contact_id�f05452&expires\u001796147741",
       "source": "ZipRecruiter",
       "status": "Review",
-      "viewed": false,
+      "viewed": true,
       "dateAdded": "2026-11-30T17:51:32.886459+00:00",
       "notes": "",
       "via": "email",
@@ -17655,5 +17655,5 @@
     }
   ],
   "lastRun": "2026-12-01T16:00:43.401607+00:00",
-  "savedAt": "2026-12-01T16:15:09.951Z"
+  "savedAt": "2026-12-01T16:15:34.398Z"
 }
