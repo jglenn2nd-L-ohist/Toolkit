@@ -2409,7 +2409,7 @@
       "salary": "",
       "url": "https://www.linkedin.com/jobs/view/4496605652/",
       "source": "LinkedIn",
-      "viewed": false,
+      "viewed": true,
       "dateAdded": "2026-12-01T16:56:09.950781+00:00",
       "notes": "",
       "remote_search": true,
@@ -17752,5 +17752,5 @@
     }
   ],
   "lastRun": "2026-12-01T16:00:43.401607+00:00",
-  "savedAt": "2026-12-01T18:27:23.431Z"
+  "savedAt": "2026-12-01T21:51:05.723Z"
 }
