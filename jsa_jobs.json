@@ -1774,66 +1774,6 @@
       "status": "Review"
     },
     {
-      "id": "1a22d9976cabCAy",
-      "company": "Harvey Nash",
-      "title": "Enterprise Resources Planning Business Analyst",
-      "location": "Alpharetta, GA",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4495620298/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-11-30T17:56:01.866308+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
-      "id": "1a22da0de62LYQS",
-      "company": "EverBank",
-      "title": "Lending Strategy & Business Ops Associate, Data Analytics & Reporting",
-      "location": "Charlotte, NC",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4494220378/",
-      "source": "LinkedIn",
-      "viewed": false,
-      "dateAdded": "2026-11-30T18:04:07.138812+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
-      "id": "1a22da0e9224gDn",
-      "company": "MACHINE LEARNING TECHNOLOGIES LLC",
-      "title": "Data Analyst",
-      "location": "Charlotte, NC",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4495365145/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-11-30T18:04:09.890572+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
       "id": "1a22da1020dD__A",
       "company": "Visionary Innovative Technology Solutions LLC",
       "title": "Full Time Only: Business Analyst – AML and SQL",
@@ -1854,66 +1794,6 @@
       "loc_class": "allowed",
       "filter_version": "2026-10-09.1",
       "status": "Review"
-    },
-    {
-      "id": "1a22dab4626mNrL",
-      "company": "Haystack",
-      "title": "System Analyst",
-      "location": "North Carolina, United States",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4495676973/",
-      "source": "LinkedIn",
-      "viewed": false,
-      "dateAdded": "2026-11-30T18:15:29.062558+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
-      "id": "1a22db00420ZIow",
-      "company": "RBCI",
-      "title": "Junior Data Analyst- 62-02-8013",
-      "location": "Charleston, SC",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496033998/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-11-30T18:20:39.840066+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
-      "id": "1a22db2e2afSMyj",
-      "company": "FindCore",
-      "title": "Data Analyst - Fully Remote",
-      "location": "United States",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4494251747/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-11-30T18:23:47.887712+00:00",
-      "notes": "",
-      "remote_search": true,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "us_remote",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
     },
     {
       "id": "1a22db3ecc07dDk",
@@ -1938,46 +1818,6 @@
       "status": "Review"
     },
     {
-      "id": "1a22db4fa2fOxAI",
-      "company": "The Home Depot",
-      "title": "Logistics Analyst, Transportation",
-      "location": "Atlanta, GA",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496212304/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-11-30T18:26:04.975434+00:00",
-      "notes": "",
-      "remote_search": true,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
-      "id": "1a22db5007aIXCA",
-      "company": "Citi",
-      "title": "ETF Operations Analyst",
-      "location": "Tampa, FL",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4486908768/",
-      "source": "LinkedIn",
-      "viewed": false,
-      "dateAdded": "2026-11-30T18:26:06.586108+00:00",
-      "notes": "",
-      "remote_search": true,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
       "id": "1a22db60823kIDC",
       "company": "Pathward",
       "title": "Business Analyst Advisor",
@@ -1998,86 +1838,6 @@
       "loc_class": "us_remote",
       "filter_version": "2026-10-09.1",
       "status": "Review"
-    },
-    {
-      "id": "1a22db60edfQ5sD",
-      "company": "Superworq",
-      "title": "Business Analyst II",
-      "location": "United States",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4495929573/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-11-30T18:27:15.807063+00:00",
-      "notes": "",
-      "remote_search": true,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "us_remote",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
-      "id": "1a22db66c87T-VJ",
-      "company": "Industrial Electric Mfg. (IEM)",
-      "title": "Analytics Engineer",
-      "location": "United States",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496364557/",
-      "source": "LinkedIn",
-      "viewed": false,
-      "dateAdded": "2026-11-30T18:27:39.783997+00:00",
-      "notes": "",
-      "remote_search": true,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "us_remote",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
-      "id": "1a22db6a731sng3",
-      "company": "Acuity Insurance",
-      "title": "Product Analyst - Operations",
-      "location": "United States",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4421950852/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-11-30T18:27:54.801156+00:00",
-      "notes": "",
-      "remote_search": true,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "us_remote",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
-    },
-    {
-      "id": "1a22db7cc789JET",
-      "company": "VSE Aviation",
-      "title": "Associate Supply Chain Business Analyst (USI5)",
-      "location": "Miramar, FL",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496389537/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-11-30T18:29:09.880874+00:00",
-      "notes": "",
-      "remote_search": true,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "pass",
-      "filter_reasons": [],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "New"
     },
     {
       "id": "1a22d9515e4u58T",
@@ -9350,7 +9110,19 @@
     "https://www.linkedin.com/jobs/view/4487566821/",
     "https://www.linkedin.com/comm/jobs/view/4493951465/?trackingId=G3hyHolXLvhRGLE91FZxdw%3D%3D&refId=UeqE3ldOBief9qBv6ay%2FwA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3ByD9xzi3cSlSbknmMhEMtyA%3D%3D&midToken=AQEh9l5-mxCz-A&midSig%IjVIkomyGYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4493951465_ssid_8461940610_fmid_q9jfse~mwxm67aj~uk_crv_1&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4493951465_ssid_8461940610_fmid_q9jfse~mwxm67aj~uk_crv_1-null-q9jfse~mwxm67aj~uk-null-null&eid=q9jfse-mwxm67aj-uk&otpToken=ZmI1YWJmYzNmNWI3YzY0NWIyMzQ5MTRiYTJlYjFiNjMwMTNjMDBlN2I1Njc4OTI1ZTM2M2ZkOTM3NDZkN2YxM2I2ZDU3MWI4ZTA5NjVmOWE0ZDQ1MzIzZDUzZTc5ZmFmZGI1MDA5YjJjY2Q0NWU4MGE1Yjc1ZGFiZDFhMjFiY2EyMGU0ZGM4NzRiNzU5N2ViOTUsMiwx",
     "https://www.linkedin.com/comm/jobs/view/4490821464/?trackingId=X82t1Oefvd3ZmcLMlCHWjQ%3D%3D&refId=sTvOaIFzyUPkmMTHlB2Z2Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_jobs_facet_suggestions%3BTr6oPeDFTRa8HMwbWDRdYQ%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=1osO29NcMwFYw1&trk=eml-email_jobs_facet_suggestions-JOBS_POSTING_SECTION_1-0-job_card_0_jobid_4490821464_sectionid_272001_fmid_q9jfse~mwwgxvau~n&trkEmail=eml-email_jobs_facet_suggestions-JOBS_POSTING_SECTION_1-0-job_card_0_jobid_4490821464_sectionid_272001_fmid_q9jfse~mwwgxvau~n-null-q9jfse~mwwgxvau~n-null-null&eid=q9jfse-mwwgxvau-n&otpToken=ODVjNDBmNTJlYTJjMjcwNWU4Njc5OGYyNzY5NjY0NmJiOTExNzFlYjUzNWU3MDAzMGIzM2JmODhjODIzMzQ5Zjg3NDYwMzcxYmQ4ODNmYzZkNmVkMzlkODAxOTQ1YmRkMmVlMjkyMzIyNWUwZjE5MzczMWE5M2Y0ZjQ1NjZlYTY4MTNlNTE4M2ZmMDcyM2EzNGQsMiwx",
-    "https://www.linkedin.com/comm/jobs/view/4495028255/?trackingId=t9wq9xbErn2wWRsZ0kglkw%3D%3D&refId=%2FvMQw%2F6u6amhbe%2B%2F%2FZBEuQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BnSkltBydRnah3sp9pKaJPQ%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=2vu8wwcGuqIYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4495028255_ssid_15402374820_fmid_q9jfse~mwzn1o30~kq_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4495028255_ssid_15402374820_fmid_q9jfse~mwzn1o30~kq_crv_8-null-q9jfse~mwzn1o30~kq-null-null&eid=q9jfse-mwzn1o30-kq&otpToken=OTQwY2U1M2QwY2VlYmE2NWI1NjcwYTZhNTk5OTNhN2YxYzgxMjJjM2Q3Nzc1ZmRhYzQ0ZmM5YTMyZDc2ZWJmOTU0ZTU2NmYyNDk2ZmVjMGEzODEyNzAzYjViNzhjMzMxZDdlMGQzM2I0NWFjNjI0NjU4ZjMzN2FlZjI1NzVkZTIyMGY1MWVlYTcwMmFlMTY2ZjgsMiwx"
+    "https://www.linkedin.com/comm/jobs/view/4495028255/?trackingId=t9wq9xbErn2wWRsZ0kglkw%3D%3D&refId=%2FvMQw%2F6u6amhbe%2B%2F%2FZBEuQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BnSkltBydRnah3sp9pKaJPQ%3D%3D&midToken=AQEh9l5-mxCz-A&midSig=2vu8wwcGuqIYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4495028255_ssid_15402374820_fmid_q9jfse~mwzn1o30~kq_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4495028255_ssid_15402374820_fmid_q9jfse~mwzn1o30~kq_crv_8-null-q9jfse~mwzn1o30~kq-null-null&eid=q9jfse-mwzn1o30-kq&otpToken=OTQwY2U1M2QwY2VlYmE2NWI1NjcwYTZhNTk5OTNhN2YxYzgxMjJjM2Q3Nzc1ZmRhYzQ0ZmM5YTMyZDc2ZWJmOTU0ZTU2NmYyNDk2ZmVjMGEzODEyNzAzYjViNzhjMzMxZDdlMGQzM2I0NWFjNjI0NjU4ZjMzN2FlZjI1NzVkZTIyMGY1MWVlYTcwMmFlMTY2ZjgsMiwx",
+    "https://www.linkedin.com/jobs/view/4495620298/",
+    "https://www.linkedin.com/jobs/view/4494220378/",
+    "https://www.linkedin.com/jobs/view/4495365145/",
+    "https://www.linkedin.com/jobs/view/4495676973/",
+    "https://www.linkedin.com/jobs/view/4496033998/",
+    "https://www.linkedin.com/jobs/view/4494251747/",
+    "https://www.linkedin.com/jobs/view/4496212304/",
+    "https://www.linkedin.com/jobs/view/4486908768/",
+    "https://www.linkedin.com/jobs/view/4495929573/",
+    "https://www.linkedin.com/jobs/view/4496364557/",
+    "https://www.linkedin.com/jobs/view/4421950852/",
+    "https://www.linkedin.com/jobs/view/4496389537/"
   ],
   "dismissedKeys": [
     {
@@ -17776,8 +17548,56 @@
     {
       "k": "haystack|junior people data analyst",
       "at": "2026-11-30T18:44:02.652Z"
+    },
+    {
+      "k": "harvey nash|enterprise resources planning business analyst",
+      "at": "2026-12-01T13:31:03.137Z"
+    },
+    {
+      "k": "everbank|lending strategy business ops associate data analytics reporting",
+      "at": "2026-12-01T13:31:03.137Z"
+    },
+    {
+      "k": "machine learning technologies|data analyst",
+      "at": "2026-12-01T13:31:03.138Z"
+    },
+    {
+      "k": "haystack|system analyst",
+      "at": "2026-12-01T13:31:03.138Z"
+    },
+    {
+      "k": "rbci|junior data analyst 62 02 8013",
+      "at": "2026-12-01T13:31:03.138Z"
+    },
+    {
+      "k": "findcore|data analyst fully remote",
+      "at": "2026-12-01T13:31:03.138Z"
+    },
+    {
+      "k": "home depot|logistics analyst transportation",
+      "at": "2026-12-01T13:31:03.138Z"
+    },
+    {
+      "k": "citi|etf operations analyst",
+      "at": "2026-12-01T13:31:03.139Z"
+    },
+    {
+      "k": "superworq|business analyst ii",
+      "at": "2026-12-01T13:31:03.139Z"
+    },
+    {
+      "k": "industrial electric mfg iem|analytics engineer",
+      "at": "2026-12-01T13:31:03.139Z"
+    },
+    {
+      "k": "acuity insurance|product analyst operations",
+      "at": "2026-12-01T13:31:03.139Z"
+    },
+    {
+      "k": "vse aviation|associate supply chain business analyst usi5",
+      "at": "2026-12-01T13:31:03.140Z"
     }
   ],
   "lastRun": "2026-12-01T08:37:43.625350+00:00",
-  "savedAt": "2026-12-01T13:30:35.844Z"
+  "savedAt": "2026-12-01T13:31:03.140Z"
 }
