@@ -1706,116 +1706,6 @@
   ],
   "jobs": [
     {
-      "id": "1a2326e74aa3pAo",
-      "company": "LTM",
-      "title": "Salesforce Business Analyst",
-      "location": "Atlanta, GA",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496751921/",
-      "source": "LinkedIn",
-      "viewed": false,
-      "dateAdded": "2026-12-01T16:27:09.354827+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "review",
-      "filter_reasons": [
-        "jd_term:sdlc/wireframes/user_stories"
-      ],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "Review"
-    },
-    {
-      "id": "1a2326e7d0ecDhh",
-      "company": "LTM",
-      "title": "Salesforce nCino Business Analyst",
-      "location": "Atlanta, GA",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496752910/",
-      "source": "LinkedIn",
-      "viewed": false,
-      "dateAdded": "2026-12-01T16:27:11.502297+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "review",
-      "filter_reasons": [
-        "jd_term:sdlc/wireframes/user_stories"
-      ],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "Review"
-    },
-    {
-      "id": "1a232710b6aIYq7",
-      "company": "DRS IT Solutions Inc",
-      "title": "Business Intelligence Developer",
-      "location": "Atlanta, GA",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496745595/",
-      "source": "LinkedIn",
-      "viewed": false,
-      "dateAdded": "2026-12-01T16:29:59.018281+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "review",
-      "filter_reasons": [
-        "jd_term:sdlc/wireframes/user_stories"
-      ],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "Review"
-    },
-    {
-      "id": "1a2327390f7JA8P",
-      "company": "Procon Consulting",
-      "title": "Business Analyst",
-      "location": "Tampa, FL",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496520236/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-12-01T16:32:44.279549+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "review",
-      "filter_reasons": [
-        "jd_term:sdlc/wireframes/user_stories"
-      ],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "Review"
-    },
-    {
-      "id": "1a23258275eUOio",
-      "company": "Gusto",
-      "title": "People Tech Business Systems Analyst",
-      "location": "Atlanta Metropolitan Area",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4489101422/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-12-01T16:02:47.774245+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "review",
-      "filter_reasons": [
-        "jd_term:sdlc/wireframes/user_stories"
-      ],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "Review"
-    },
-    {
       "id": "1a23258815f0U0a",
       "company": "SANY America",
       "title": "Product Data Analyst",
@@ -1834,72 +1724,6 @@
       "loc_class": "allowed",
       "filter_version": "2026-10-09.1",
       "status": "Applied"
-    },
-    {
-      "id": "1a23259b561bLuT",
-      "company": "Career Soft Solutions Inc",
-      "title": "Business Intelligence and Reporting Tools",
-      "location": "Atlanta, GA",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4494580093/",
-      "source": "LinkedIn",
-      "viewed": false,
-      "dateAdded": "2026-12-01T16:04:29.665948+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "review",
-      "filter_reasons": [
-        "jd_term:sdlc/wireframes/user_stories"
-      ],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "Review"
-    },
-    {
-      "id": "1a23259bdd7WwaQ",
-      "company": "nLeague",
-      "title": "BIRT Developer (Business Intelligence and Reporting Tools)",
-      "location": "Atlanta, GA",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496520508/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-12-01T16:04:31.831546+00:00",
-      "notes": "",
-      "remote_search": false,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "review",
-      "filter_reasons": [
-        "jd_term:sdlc/wireframes/user_stories"
-      ],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "Review"
-    },
-    {
-      "id": "1a232861e1a2Uyb",
-      "company": "MagnaCare",
-      "title": "Business Analyst",
-      "location": "Chapel Hill, NC",
-      "salary": "",
-      "url": "https://www.linkedin.com/jobs/view/4496227075/",
-      "source": "LinkedIn",
-      "viewed": true,
-      "dateAdded": "2026-12-01T16:53:00.058303+00:00",
-      "notes": "",
-      "remote_search": true,
-      "via": "proactive",
-      "enriched": true,
-      "filter_status": "review",
-      "filter_reasons": [
-        "jd_term:sdlc/wireframes/user_stories"
-      ],
-      "loc_class": "allowed",
-      "filter_version": "2026-10-09.1",
-      "status": "Review"
     },
     {
       "id": "1a22d97344flJeJ",
@@ -8575,7 +8399,15 @@
     "https://www.linkedin.com/jobs/view/4496227003/",
     "https://www.linkedin.com/jobs/view/4496605652/",
     "https://www.linkedin.com/jobs/view/4496369764/",
-    "https://www.linkedin.com/jobs/view/4494872125/"
+    "https://www.linkedin.com/jobs/view/4494872125/",
+    "https://www.linkedin.com/jobs/view/4496751921/",
+    "https://www.linkedin.com/jobs/view/4496752910/",
+    "https://www.linkedin.com/jobs/view/4496745595/",
+    "https://www.linkedin.com/jobs/view/4496520236/",
+    "https://www.linkedin.com/jobs/view/4489101422/",
+    "https://www.linkedin.com/jobs/view/4494580093/",
+    "https://www.linkedin.com/jobs/view/4496520508/",
+    "https://www.linkedin.com/jobs/view/4496227075/"
   ],
   "dismissedKeys": [
     {
@@ -17329,8 +17161,40 @@
     {
       "k": "rapidcrew solutions|supply chain analyst",
       "at": "2026-12-01T21:51:42.859Z"
+    },
+    {
+      "k": "ltm|salesforce business analyst",
+      "at": "2026-12-01T21:53:16.971Z"
+    },
+    {
+      "k": "ltm|salesforce ncino business analyst",
+      "at": "2026-12-01T21:53:16.971Z"
+    },
+    {
+      "k": "drs it solutions|business intelligence developer",
+      "at": "2026-12-01T21:53:16.971Z"
+    },
+    {
+      "k": "procon consulting|business analyst",
+      "at": "2026-12-01T21:53:16.971Z"
+    },
+    {
+      "k": "gusto|people tech business systems analyst",
+      "at": "2026-12-01T21:53:16.971Z"
+    },
+    {
+      "k": "career soft solutions|business intelligence and reporting tools",
+      "at": "2026-12-01T21:53:16.971Z"
+    },
+    {
+      "k": "nleague|birt developer business intelligence and reporting tools",
+      "at": "2026-12-01T21:53:16.971Z"
+    },
+    {
+      "k": "magnacare|business analyst",
+      "at": "2026-12-01T21:53:16.971Z"
     }
   ],
   "lastRun": "2026-12-01T16:00:43.401607+00:00",
-  "savedAt": "2026-12-01T21:53:08.266Z"
+  "savedAt": "2026-12-01T21:53:16.972Z"
 }
