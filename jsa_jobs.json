@@ -1,39 +1,6 @@
 {
   "runStats": [
     {
-      "at": "2026-10-27T14:47:10.315161+00:00",
-      "runner": "proactive",
-      "rules": "2026-10-09.1",
-      "bySource": {
-        "LinkedIn": {
-          "pass": 13,
-          "review": 1,
-          "reject": 608
-        },
-        "Greenhouse": {
-          "pass": 0,
-          "review": 0,
-          "reject": 4
-        }
-      },
-      "reasons": {
-        "title_excluded": 348,
-        "out_of_area": 183,
-        "title_not_target": 153,
-        "healthcare": 62,
-        "title_unlisted": 49,
-        "staffing_outside_atlanta": 31,
-        "remote_unverified": 12,
-        "foreign": 3,
-        "jd_term": 2,
-        "clearance_required": 1,
-        "location_unknown": 1
-      },
-      "found": 626,
-      "opened": 17,
-      "region": "rotation"
-    },
-    {
       "at": "2026-10-27T18:28:03.062927+00:00",
       "runner": "email",
       "rules": "2026-10-09.1",
@@ -1701,9 +1668,191 @@
       "cards": 4542,
       "searches": 66,
       "complete": 35
+    },
+    {
+      "at": "2026-12-01T17:03:29.226013+00:00",
+      "runner": "proactive",
+      "rules": "2026-10-09.1",
+      "bySource": {
+        "LinkedIn": {
+          "pass": 19,
+          "review": 5,
+          "reject": 1239
+        },
+        "Greenhouse": {
+          "pass": 0,
+          "review": 0,
+          "reject": 5
+        }
+      },
+      "reasons": {
+        "title_excluded": 762,
+        "title_not_target": 307,
+        "out_of_area": 248,
+        "healthcare": 102,
+        "title_unlisted": 94,
+        "staffing_outside_atlanta": 53,
+        "remote_unverified": 23,
+        "jd_term": 5,
+        "foreign": 5
+      },
+      "found": 1268,
+      "opened": 41,
+      "region": "rotation",
+      "cards": 3102,
+      "searches": 66,
+      "complete": 5
     }
   ],
   "jobs": [
+    {
+      "id": "1a2326c4df0N_mF",
+      "company": "FanDuel",
+      "title": "Product Analyst",
+      "location": "Atlanta, GA",
+      "salary": "",
+      "url": "https://www.linkedin.com/jobs/view/4494558880/",
+      "source": "LinkedIn",
+      "viewed": false,
+      "dateAdded": "2026-12-01T16:24:48.368860+00:00",
+      "notes": "",
+      "remote_search": false,
+      "via": "proactive",
+      "enriched": true,
+      "filter_status": "pass",
+      "filter_reasons": [],
+      "loc_class": "allowed",
+      "filter_version": "2026-10-09.1",
+      "status": "New"
+    },
+    {
+      "id": "1a2326e74aa3pAo",
+      "company": "LTM",
+      "title": "Salesforce Business Analyst",
+      "location": "Atlanta, GA",
+      "salary": "",
+      "url": "https://www.linkedin.com/jobs/view/4496751921/",
+      "source": "LinkedIn",
+      "viewed": false,
+      "dateAdded": "2026-12-01T16:27:09.354827+00:00",
+      "notes": "",
+      "remote_search": false,
+      "via": "proactive",
+      "enriched": true,
+      "filter_status": "review",
+      "filter_reasons": [
+        "jd_term:sdlc/wireframes/user_stories"
+      ],
+      "loc_class": "allowed",
+      "filter_version": "2026-10-09.1",
+      "status": "Review"
+    },
+    {
+      "id": "1a2326e7d0ecDhh",
+      "company": "LTM",
+      "title": "Salesforce nCino Business Analyst",
+      "location": "Atlanta, GA",
+      "salary": "",
+      "url": "https://www.linkedin.com/jobs/view/4496752910/",
+      "source": "LinkedIn",
+      "viewed": false,
+      "dateAdded": "2026-12-01T16:27:11.502297+00:00",
+      "notes": "",
+      "remote_search": false,
+      "via": "proactive",
+      "enriched": true,
+      "filter_status": "review",
+      "filter_reasons": [
+        "jd_term:sdlc/wireframes/user_stories"
+      ],
+      "loc_class": "allowed",
+      "filter_version": "2026-10-09.1",
+      "status": "Review"
+    },
+    {
+      "id": "1a232710b6aIYq7",
+      "company": "DRS IT Solutions Inc",
+      "title": "Business Intelligence Developer",
+      "location": "Atlanta, GA",
+      "salary": "",
+      "url": "https://www.linkedin.com/jobs/view/4496745595/",
+      "source": "LinkedIn",
+      "viewed": false,
+      "dateAdded": "2026-12-01T16:29:59.018281+00:00",
+      "notes": "",
+      "remote_search": false,
+      "via": "proactive",
+      "enriched": true,
+      "filter_status": "review",
+      "filter_reasons": [
+        "jd_term:sdlc/wireframes/user_stories"
+      ],
+      "loc_class": "allowed",
+      "filter_version": "2026-10-09.1",
+      "status": "Review"
+    },
+    {
+      "id": "1a2327390f7JA8P",
+      "company": "Procon Consulting",
+      "title": "Business Analyst",
+      "location": "Tampa, FL",
+      "salary": "",
+      "url": "https://www.linkedin.com/jobs/view/4496520236/",
+      "source": "LinkedIn",
+      "viewed": false,
+      "dateAdded": "2026-12-01T16:32:44.279549+00:00",
+      "notes": "",
+      "remote_search": false,
+      "via": "proactive",
+      "enriched": true,
+      "filter_status": "review",
+      "filter_reasons": [
+        "jd_term:sdlc/wireframes/user_stories"
+      ],
+      "loc_class": "allowed",
+      "filter_version": "2026-10-09.1",
+      "status": "Review"
+    },
+    {
+      "id": "1a2327e83187WBa",
+      "company": "Bank of America",
+      "title": "Transaction Management Operations Analyst - Wealth Management Operations",
+      "location": "Jacksonville, FL",
+      "salary": "",
+      "url": "https://www.linkedin.com/jobs/view/4496386171/",
+      "source": "LinkedIn",
+      "viewed": false,
+      "dateAdded": "2026-12-01T16:44:41.624497+00:00",
+      "notes": "",
+      "remote_search": false,
+      "via": "proactive",
+      "enriched": true,
+      "filter_status": "pass",
+      "filter_reasons": [],
+      "loc_class": "allowed",
+      "filter_version": "2026-10-09.1",
+      "status": "New"
+    },
+    {
+      "id": "1a23285bd48cbDS",
+      "company": "Keen",
+      "title": "Revenue And Marketing Analyst",
+      "location": "Miami, FL",
+      "salary": "",
+      "url": "https://www.linkedin.com/jobs/view/4495322974/",
+      "source": "LinkedIn",
+      "viewed": false,
+      "dateAdded": "2026-12-01T16:52:35.272875+00:00",
+      "notes": "",
+      "remote_search": false,
+      "via": "proactive",
+      "enriched": true,
+      "filter_status": "pass",
+      "filter_reasons": [],
+      "loc_class": "allowed",
+      "filter_version": "2026-10-09.1",
+      "status": "New"
+    },
     {
       "id": "1a23256e36eCUFl",
       "company": "Insight Global",
@@ -17603,5 +17752,5 @@
     }
   ],
   "lastRun": "2026-12-01T16:00:43.401607+00:00",
-  "savedAt": "2026-12-01T16:56:43.418692+00:00"
+  "savedAt": "2026-12-01T17:03:29.724586+00:00"
 }
