@@ -397,9 +397,14 @@ function normTitle(t){ t=(t||'').toLowerCase();
   t=t.replace(/\((remote|hybrid|on-?site)[^)]*\)/g,' ');
   t=t.replace(/[-\u2013|]\s*(remote|hybrid|on-?site)\b.*$/,' ');
   return t.replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim(); }
+// MUST match url_key() in jsa_store.py
+function urlKey(u){ u=(u||'').trim().toLowerCase().replace(/\/+$/,'');
+  const m = u.match(/\/jobs\/view\/(?:[^\/?]*-)?(\d{6,})/) || u.match(/currentjobid=(\d+)/);
+  return m ? 'linkedin:'+m[1] : u.split('?')[0]; }
 function altKey(j){ return normCompany(j.company)+'|'+normTitle(j.title); }
 function dismissJob(j){
-  if (j.url && !dismissed.includes(j.url)) dismissed.push(j.url);
+  const uk = urlKey(j.url);
+  if (uk && !dismissed.includes(uk)) dismissed.push(uk);
   const k = altKey(j);
   if (!dismissedKeys.some(d=>d.k===k)) dismissedKeys.push({k, at:new Date().toISOString()});
 }
@@ -461,7 +466,15 @@ async function loadFromGitHub(showToast) {
       if (!r.ok) throw new Error('Fetch failed: ' + r.status);
       const d = await r.json();
       fileSha = d.sha;
-      parsed = JSON.parse(decodeURIComponent(escape(atob(d.content.replace(/\n/g,'')))));
+      if (d.content) {
+        parsed = JSON.parse(decodeURIComponent(escape(atob(d.content.replace(/\n/g,'')))));
+      } else {
+        // Over 1 MB GitHub sends the sha but no content: fetch the body with the raw media type.
+        const rr = await fetch(GITHUB_API + '?raw=' + Date.now(), { cache: 'no-store',
+          headers: { 'Authorization': 'token ' + t, 'Accept': 'application/vnd.github.raw' }});
+        if (!rr.ok) throw new Error('Fetch failed: ' + rr.status);
+        parsed = await rr.json();
+      }
     } else {
       const r = await fetch(GITHUB_RAW + '?t=' + Date.now());   // read-only fallback (public repo only)
       if (!r.ok) throw new Error('Fetch failed: ' + r.status + ' — set token in Settings');
@@ -470,7 +483,7 @@ async function loadFromGitHub(showToast) {
     }
     jobs      = Array.isArray(parsed.jobs) ? parsed.jobs : [];
     outreach  = Array.isArray(parsed.outreach) ? parsed.outreach : [];
-    dismissed = Array.isArray(parsed.dismissed) ? parsed.dismissed : [];
+    dismissed = [...new Set((Array.isArray(parsed.dismissed) ? parsed.dismissed : []).map(urlKey))];   // short keys, not full URLs
     dismissedKeys = Array.isArray(parsed.dismissedKeys) ? parsed.dismissedKeys : [];
     const { jobs: _j, outreach: _o, dismissed: _d, dismissedKeys: _k, lastRun: _l, savedAt: _s, ...extra } = parsed;
     fileExtra = extra;
@@ -498,7 +511,7 @@ async function saveToGitHub() {
   if (!t) { showSaveInd('No token — go to Settings', true); return; }
   if (!fileSha) { showSaveInd('Not loaded with token — Sync first', true); return; }
   const content = btoa(unescape(encodeURIComponent(
-    JSON.stringify({ ...fileExtra, jobs, outreach, dismissed, dismissedKeys, lastRun, savedAt: new Date().toISOString() }, null, 2)
+    JSON.stringify({ ...fileExtra, jobs, outreach, dismissed, dismissedKeys, lastRun, savedAt: new Date().toISOString() })
   )));
   try {
     const body = { message: 'JSA update ' + new Date().toISOString().slice(0,10), content, sha: fileSha };
@@ -713,7 +726,7 @@ async function restoreLastRemoved() {
   // the button existed but this function did not — restore was broken
   if (!lastRemoved) return;
   const j = lastRemoved; lastRemoved = null;
-  dismissed = dismissed.filter(u => u !== j.url);
+  dismissed = dismissed.filter(u => u !== urlKey(j.url));
   const k = altKey(j); dismissedKeys = dismissedKeys.filter(d => d.k !== k);
   jobs.unshift(j);
   document.querySelectorAll('#restore-btn').forEach(b => b.style.display = 'none');

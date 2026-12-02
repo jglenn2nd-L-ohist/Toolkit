@@ -241,6 +241,7 @@ def main():
     # Skip anything already stored, dismissed, or previously rejected — no wasted fetches
     seen_u = {jsa_store.url_key(j) for j in data.get('jobs', []) + rj['rejects'] if j.get('url')}
     seen_u |= {jsa_store.url_key({'url': d}) for d in data.get('dismissed', [])}
+    seen_u |= jsa_store.seen_keys(token)      # ~2 weeks of rejects, not just the last 1,500
     seen_a = {jsa_store.alt_key(j) for j in data.get('jobs', [])} | jsa_store.dismissed_keys(data)
     print(f"Current: {len(data.get('jobs', []))} jobs, {len(rj['rejects'])} known rejects")
 

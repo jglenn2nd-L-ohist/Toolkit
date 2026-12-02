@@ -15,7 +15,7 @@ evaluate() never silently drops anything. Every decision carries reason codes.
 
 import re
 
-FILTER_VERSION = '2026-10-09.1'   # bump when rules change; stamped on every record
+FILTER_VERSION = '2026-12-01.1'   # bump when rules change; stamped on every record
 
 # ── WHERE YOU CAN WORK ────────────────────────────────────
 ALLOWED_STATES = {'GA', 'FL', 'NC', 'SC'}
@@ -86,7 +86,11 @@ TARGET_TITLES = [
     'distribution analyst', 'pricing analyst', 'system analyst',
 ]
 # 'data' anywhere before 'analyst' also counts (Data & Automation Analyst, Data Impact Analyst)
-TARGET_REGEX = r'\bdata\b.{0,25}\banalyst\b'
+TARGET_REGEX = (r'\bdata\b.{0,25}\banalyst\b'
+                # 12-01: widened at your request — RevOps (abbreviation was missed), customer success,
+                # market research, workforce management, and campaign analyst roles
+                r'|\b(revops|rev ops|customer success|market research|workforce|campaign)\b.{0,40}\banalyst\b'
+                r'|\banalyst\b.{0,25}\b(campaign|workforce|revops)\b')
 # Titles containing these words but no TARGET_TITLES match go to REVIEW, not reject.
 # Your call on each; promote recurring families into TARGET_TITLES.
 ANALYST_WORDS = r'\b(analyst|analytics|insights?|intelligence)\b'

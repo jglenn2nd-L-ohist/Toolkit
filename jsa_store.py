@@ -14,7 +14,11 @@ from datetime import datetime, timezone
 DATA_REPO    = os.environ.get('JSA_DATA_REPO', 'jglenn2nd-L-ohist/Toolkit')
 JOBS_FILE    = 'jsa_jobs.json'
 REJECTS_FILE = 'jsa_rejects.json'
-REJECTS_KEEP = 1500          # rolling window; rejects are for auditing, not forever
+REJECTS_KEEP = 1500          # rolling window of DETAILED rejects, for auditing
+SEEN_FILE    = 'jsa_seen.json'
+SEEN_KEEP    = 20000         # 12-01: rejected job IDs remembered (~2 weeks of runs). Before this,
+                             # only the last 1,500 rejects were remembered, less than one day's run,
+                             # so yesterday's rejects were re-checked and re-counted every day.
 STATS_KEEP   = 60
 
 
@@ -48,10 +52,21 @@ def _req(token, url, method='GET', body=None, attempts=3):
             raise
 
 
+def _raw(token, url):
+    """File body via the raw media type: works for files over GitHub's 1 MB JSON limit."""
+    req = urllib.request.Request(url, headers={'Authorization': f'token {token}', 'User-Agent': 'JSA',
+                                                'Accept': 'application/vnd.github.raw'})
+    with urllib.request.urlopen(req, timeout=NET_TIMEOUT) as r:
+        return r.read().decode('utf-8')
+
+
 def read(token, path, default):
     try:
         meta = _req(token, _api(path))
-        return json.loads(base64.b64decode(meta['content']).decode('utf-8')), meta['sha']
+        if meta.get('content'):
+            return json.loads(base64.b64decode(meta['content']).decode('utf-8')), meta['sha']
+        # Over 1 MB the API sends the sha but no content — fetch the body separately.
+        return json.loads(_raw(token, _api(path))), meta['sha']
     except urllib.error.HTTPError as e:
         if e.code == 404:
             return default, None
@@ -60,7 +75,7 @@ def read(token, path, default):
 
 def write(token, path, data, sha, message):
     body = {'message': message,
-            'content': base64.b64encode(json.dumps(data, indent=2).encode()).decode()}
+            'content': base64.b64encode(json.dumps(data, separators=(',', ':')).encode()).decode()}  # compact: ~35% smaller
     if sha:
         body['sha'] = sha
     return _req(token, _api(path), 'PUT', body)['content']['sha']
@@ -164,6 +179,8 @@ def merge_jobs(token, new_jobs, rejects, run_stat, message, retries=4, replace_i
             run_stat['nearDupes'] = near_dupes
 
         now = datetime.now(timezone.utc).isoformat()
+        # Removed jobs were stored as full LinkedIn tracking URLs (~150 chars each); keep only the key.
+        data['dismissed'] = sorted({url_key({'url': d}) for d in data.get('dismissed', []) if d})
         data['jobs'] = added + jobs
         if set_last_run:           # only the email scraper owns lastRun
             data['lastRun'] = now
@@ -190,7 +207,35 @@ def merge_jobs(token, new_jobs, rejects, run_stat, message, retries=4, replace_i
                     time.sleep(2 + attempt * 2)
                     continue
                 raise
+        remember_rejects(token, rejects, message)
     return added
+
+
+def seen_keys(token):
+    """Keys of every job rejected in the last ~2 weeks — scrapers skip these entirely."""
+    data, _ = read(token, SEEN_FILE, {'keys': []})
+    return set(data.get('keys', []))
+
+
+def remember_rejects(token, rejects, message, retries=4):
+    new = [url_key(r) for r in rejects if r.get('url')]
+    if not new:
+        return
+    for attempt in range(retries):
+        data, sha = read(token, SEEN_FILE, {'keys': []})
+        keep, have = [], set()
+        for k in new + data.get('keys', []):          # newest first, no repeats
+            if k not in have:
+                have.add(k); keep.append(k)
+        data['keys'] = keep[:SEEN_KEEP]
+        try:
+            write(token, SEEN_FILE, data, sha, message + ' (seen)')
+            return
+        except urllib.error.HTTPError as e:
+            if e.code in (409, 422) and attempt < retries - 1:
+                time.sleep(2 + attempt * 2)
+                continue
+            raise
 
 
 def summarize(records):
