@@ -253,6 +253,7 @@ def main():
     searches = [(t, c) for c in cities for t in TITLES] + ([(t, 'Remote') for t in TITLES] if with_remote else [])
     print(f"\nRegion: {region} — LinkedIn: {len(searches)} searches")
     card_rejects, complete, cards_seen = 0, 0, 0
+    card_ids = []
     for kw, loc in searches:
         hours = window_hours(loc) if region == 'rotation' else ADHOC_WINDOW_HOURS
         try:
@@ -262,6 +263,7 @@ def main():
             continue
         complete += full
         cards_seen += len(cards)
+        card_ids += [int(c['id']) for c in cards]
         added = 0
         for c in cards:
             url = f'https://www.linkedin.com/jobs/view/{c["id"]}/'
@@ -345,7 +347,7 @@ def main():
             'cards': cards_seen, 'searches': len(searches), 'complete': complete}
     added = jsa_store.merge_jobs(token, keep, rejects, stat,
         f"JSA proactive {datetime.now():%Y-%m-%d %H:%M}: +{len(keep)} kept, {len(rejects)} rejected",
-        set_last_run=False)
+        set_last_run=False, seen_ids=card_ids)
     print(f"\nWritten: {len(added)} added, {len(rejects)} rejected, {fetched} LinkedIn fetches")
     print(f"Done — {datetime.now():%H:%M:%S}\n")
 

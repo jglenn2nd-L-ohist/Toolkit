@@ -401,6 +401,41 @@ function normTitle(t){ t=(t||'').toLowerCase();
 function urlKey(u){ u=(u||'').trim().toLowerCase().replace(/\/+$/,'');
   const m = u.match(/\/jobs\/view\/(?:[^\/?]*-)?(\d{6,})/) || u.match(/currentjobid=(\d+)/);
   return m ? 'linkedin:'+m[1] : u.split('?')[0]; }
+// ── TRUE AGE (12-02) ─────────────────────────────────────
+// LinkedIn resets a job's "posted" date when it's reposted, but job IDs are assigned in order
+// (~400k/day). Comparing a job's ID with the newest ID seen gives its real original age.
+const LI_PER_DAY = 400000;
+function liId(j){ const k = urlKey(j.url); return k.startsWith('linkedin:') ? Number(k.slice(9)) : null; }
+function idFrontier(){
+  const f = fileExtra.idFrontier; if (f && f.id) return f;
+  let best = null;                                   // fallback until the scrapers record one
+  for (const j of jobs){ const i = liId(j); if (i && (!best || i > best.id)) best = {id:i, at:j.dateAdded}; }
+  return best;
+}
+function trueAgeDays(j){
+  const i = liId(j), f = idFrontier(); if (!i || !f) return null;
+  const per = f.perDay || LI_PER_DAY;
+  const nowId = f.id + per * ((Date.now() - Date.parse(f.at)) / 864e5);
+  return Math.max(0, (nowId - i) / per);
+}
+function postedDays(t){ const m = (t||'').match(/(\d+)\s+(minute|hour|day|week|month)/);
+  return m ? {minute:0,hour:0,day:+m[1],week:7*m[1],month:30*m[1]}[m[2]] : null; }
+function ageChip(j){
+  const a = trueAgeDays(j); if (a === null) return '';
+  const d = Math.round(a), pd = postedDays(j.posted), repost = pd !== null && a - pd > 3;
+  const col = a <= 2 ? 'var(--green)' : a <= 7 ? 'var(--amber)' : 'inherit';
+  const tip = 'Estimated from the LinkedIn job ID' + (j.posted ? '. LinkedIn showed: posted ' + j.posted : '');
+  return `<span class="chip ch-src" style="color:${col}" title="${tip}">${repost ? 'Repost · orig ~'+d+'d' : (d < 1 ? 'new today' : '~'+d+'d old')}</span>`;
+}
+function applicantsChip(j){
+  const a = j.applicants || ''; if (!a) return '';
+  let m, t = a;
+  if ((m = a.match(/first (\d+)/i))) t = '<' + m[1] + ' applicants';
+  else if ((m = a.match(/over (\d+)/i))) t = m[1] + '+ applicants';
+  return `<span class="chip ch-src" title="When the job was scraped">${t}</span>`;
+}
+function sortAge(j){ const a = trueAgeDays(j); return a !== null ? a : (Date.now() - Date.parse(j.dateAdded)) / 864e5; }
+
 function altKey(j){ return normCompany(j.company)+'|'+normTitle(j.title); }
 function dismissJob(j){
   const uk = urlKey(j.url);
@@ -613,6 +648,7 @@ function renderJobs() {
     return true;
   });
 
+  filtered.sort((a, b) => sortAge(a) - sortAge(b));     // truly newest first, reposts sink
   document.getElementById('post-count').textContent = filtered.length + ' of ' + jobs.length + ' jobs';
   document.getElementById('badge-post').textContent = jobs.length;
 
@@ -636,6 +672,7 @@ function renderJobs() {
       </div>
       <div class="job-right">
         <span class="chip ${sc}">${j.status||'New'}</span>
+        ${ageChip(j)}${applicantsChip(j)}
         <span class="chip ch-src">${j.source}</span>
         <span class="chip ch-src" title="How this job reached you">${({email:"✉ email",proactive:"⌕ search",legacy:"older"})[viaOf(j)]}</span>
       </div>

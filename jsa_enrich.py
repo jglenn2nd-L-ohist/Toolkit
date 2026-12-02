@@ -47,6 +47,7 @@ def linkedin(url):
         'location': pick(r'topcard__flavor--bullet">\s*([^<]+)'),
         'salary':   pick(r'compensation__salary[^>]*>\s*([^<]+)'),
         'posted':   pick(r'posted-time-ago__text[^>]*>\s*([^<]+)').lower(),
+        'applicants': pick(r'num-applicants__caption[^>]*>\s*([^<]+)'),
         'jd':       _clean(desc.group(1)),
     }
 
@@ -96,5 +97,11 @@ def apply_enrichment(job, data):
     # Email-parsed titles bleed ('Business Analyst I United States'); trust the posting
     if data.get('title'):
         job['title'] = data['title']
+    # As shown on LinkedIn at scrape time. 'posted' resets when a job is reposted; the true
+    # original age comes from the job ID (see id_frontier in jsa_store.py).
+    if data.get('posted'):
+        job['posted'] = data['posted']
+    if data.get('applicants'):
+        job['applicants'] = data['applicants']
     job['enriched'] = True
     return job

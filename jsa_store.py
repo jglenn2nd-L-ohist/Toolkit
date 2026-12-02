@@ -147,8 +147,28 @@ def dismissed_keys(data):
 
 
 # ── MERGE-WRITE ───────────────────────────────────────────
+IDS_PER_DAY = 400_000   # LinkedIn assigns job IDs in order, ~400k a day (measured Dec 2026, approximate)
+
+
+def linkedin_id(j):
+    k = url_key(j)
+    return int(k.split(':')[1]) if k.startswith('linkedin:') else None
+
+
+def update_frontier(data, ids):
+    """Record the newest LinkedIn job ID seen and when. The app estimates each job's TRUE
+    original age from (frontier - id) / IDS_PER_DAY — reposts reset LinkedIn's 'posted' date,
+    but they keep their original ID."""
+    ids = [i for i in ids if i]
+    if not ids:
+        return
+    top, f = max(ids), data.get('idFrontier') or {}
+    if top > f.get('id', 0):
+        data['idFrontier'] = {'id': top, 'at': datetime.now(timezone.utc).isoformat(), 'perDay': IDS_PER_DAY}
+
+
 def merge_jobs(token, new_jobs, rejects, run_stat, message, retries=4, replace_ids=None,
-               set_last_run=True):
+               set_last_run=True, seen_ids=None):
     """
     Add new_jobs to jsa_jobs.json, append rejects to jsa_rejects.json, record run_stat.
     replace_ids: set of job ids to REMOVE from the live file (used by backfill).
@@ -179,6 +199,7 @@ def merge_jobs(token, new_jobs, rejects, run_stat, message, retries=4, replace_i
             run_stat['nearDupes'] = near_dupes
 
         now = datetime.now(timezone.utc).isoformat()
+        update_frontier(data, list(seen_ids or []) + [linkedin_id(j) for j in list(new_jobs) + list(rejects)])
         # Removed jobs were stored as full LinkedIn tracking URLs (~150 chars each); keep only the key.
         data['dismissed'] = sorted({url_key({'url': d}) for d in data.get('dismissed', []) if d})
         data['jobs'] = added + jobs
