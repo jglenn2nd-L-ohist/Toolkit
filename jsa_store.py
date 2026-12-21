@@ -87,6 +87,17 @@ def url_key(j):
     m = re.search(r'/jobs/view/(?:[^/?]*-)?(\d{6,})', url) or re.search(r'currentjobid=(\d+)', url)
     if m:
         return f'linkedin:{m.group(1)}'
+    # 12-21: Indeed and Glassdoor keep the job's ID in the query string. Cutting at '?' gave
+    # every Indeed job the same identity, so one removed Indeed job blocked all of them.
+    m = re.search(r'indeed\.com.*[?&]jk=([0-9a-z]+)', url)
+    if m:
+        return f'indeed:{m.group(1)}'
+    m = re.search(r'indeed\.com.*[?&]ad=([^&#]{8,60})', url)
+    if m:
+        return f'indeed-ad:{m.group(1)}'
+    m = re.search(r'glassdoor\.com.*[?&](?:joblistingid|jl)=(\d+)', url)
+    if m:
+        return f'glassdoor:{m.group(1)}'
     return url.split('?')[0]
 
 

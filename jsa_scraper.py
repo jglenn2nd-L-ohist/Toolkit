@@ -13,6 +13,7 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
 import jsa_filters, jsa_enrich, jsa_store
+import html as htmlmod
 
 # ── CONFIG ────────────────────────────────────────────────
 SCOPES      = ['https://www.googleapis.com/auth/gmail.modify']
@@ -141,7 +142,7 @@ def extract_jobs_from_email(body_html, body_text, subject):
     jobs = []
 
     # Build anchor pairs: (url, anchor_text)
-    anchor_pairs = []
+    anchor_pairs, anchor_ends = [], []
     for m in re.finditer(r'<a\s([^>]+)>(.*?)</a>', body_html, re.DOTALL):
         attrs, inner = m.group(1), m.group(2)
         href_m = re.search(r'href=["\']([^"\'<>]+)["\']', attrs)
@@ -162,17 +163,18 @@ def extract_jobs_from_email(body_html, body_text, subject):
         text = text.replace('\u2605','').replace('\u2192','').replace('\u2013','-')
         text = re.sub(r'\s+', ' ', text).strip()
         anchor_pairs.append((href, text))
+        anchor_ends.append(m.end())
 
     seen_urls, seen_alts = set(), set()
 
     for i, (href, text) in enumerate(anchor_pairs):
         if not any(d in href for d in JOB_DOMAINS):
             continue
-        base = href.split('?')[0].lower().rstrip('/')
+        base = jsa_store.url_key({'url': href})      # per-job identity (Indeed's lives in jk=)
         if base in seen_urls:
             continue
 
-        title, company, location, salary = '', '', '', ''
+        title, company, location, salary, posted = '', '', '', '', ''
 
         # Get title from anchor text
         tl = text.lower().strip('.→')
@@ -242,6 +244,21 @@ def extract_jobs_from_email(body_html, body_text, subject):
             else:
                 title = text
 
+        # Indeed: the card after the title reads  Company | Location | [Easily apply] | ... | 'N days ago'
+        if 'indeed.com' in href:
+            after = body_html[anchor_ends[i]:anchor_ends[i] + 2500]
+            toks = [re.sub(r'\s+', ' ', t).strip()
+                    for t in htmlmod.unescape(re.sub(r'<[^>]+>', '|', after)).split('|')]
+            toks = [t for t in toks if t and len(t) < 120]
+            if toks and not company and not re.search(r'apply|ago|\$', toks[0], re.I):
+                company = toks[0]
+            if len(toks) > 1 and re.search(r',\s*[A-Z]{2}\b|remote|united states|hybrid', toks[1], re.I):
+                location = toks[1]
+            for t in toks[:8]:
+                if re.search(r'\d+\+?\s+(minute|hour|day)s?\s+ago|just posted|today', t, re.I):
+                    posted = t.lower()
+                    break
+
         # LinkedIn: extract company from subject line for single-job alerts
         if 'linkedin.com' in href and (not company or company == 'See posting'):
             # Subject formats:
@@ -283,7 +300,7 @@ def extract_jobs_from_email(body_html, body_text, subject):
         if not re.search(r'analyst|analytics|intelligence', title, re.I):
             continue
 
-        alt_key = title.lower().strip()
+        alt_key = (company + '|' + title).lower().strip()   # was title only: dropped same-titled jobs
         if alt_key in seen_alts:
             continue
 
@@ -301,7 +318,8 @@ def extract_jobs_from_email(body_html, body_text, subject):
             'status': 'New',
             'viewed': False,
             'dateAdded': datetime.now(timezone.utc).isoformat(),
-            'notes': ''
+            'notes': '',
+            **({'posted': posted} if posted else {}),
         })
 
     return jobs

@@ -399,8 +399,12 @@ function normTitle(t){ t=(t||'').toLowerCase();
   return t.replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim(); }
 // MUST match url_key() in jsa_store.py
 function urlKey(u){ u=(u||'').trim().toLowerCase().replace(/\/+$/,'');
-  const m = u.match(/\/jobs\/view\/(?:[^\/?]*-)?(\d{6,})/) || u.match(/currentjobid=(\d+)/);
-  return m ? 'linkedin:'+m[1] : u.split('?')[0]; }
+  let m = u.match(/\/jobs\/view\/(?:[^\/?]*-)?(\d{6,})/) || u.match(/currentjobid=(\d+)/);
+  if (m) return 'linkedin:'+m[1];
+  if ((m = u.match(/indeed\.com.*[?&]jk=([0-9a-z]+)/))) return 'indeed:'+m[1];
+  if ((m = u.match(/indeed\.com.*[?&]ad=([^&#]{8,60})/))) return 'indeed-ad:'+m[1];
+  if ((m = u.match(/glassdoor\.com.*[?&](?:joblistingid|jl)=(\d+)/))) return 'glassdoor:'+m[1];
+  return u.split('?')[0]; }
 // ── TRUE AGE (12-02) ─────────────────────────────────────
 // LinkedIn resets a job's "posted" date when it's reposted, but job IDs are assigned in order
 // (~400k/day). Comparing a job's ID with the newest ID seen gives its real original age.
@@ -418,10 +422,18 @@ function trueAgeDays(j){
   const nowId = f.id + per * ((Date.now() - Date.parse(f.at)) / 864e5);
   return Math.max(0, (nowId - i) / per);
 }
-function postedDays(t){ const m = (t||'').match(/(\d+)\s+(minute|hour|day|week|month)/);
+function postedDays(t){ if (/just posted|today/i.test(t||'')) return 0; const m = (t||'').match(/(\d+)\+?\s+(minute|hour|day|week|month)/);
   return m ? {minute:0,hour:0,day:+m[1],week:7*m[1],month:30*m[1]}[m[2]] : null; }
+function postedAgeNow(j){   // non-LinkedIn: age from the site's own "N days ago" at scrape time
+  const pd = postedDays(j.posted); return pd === null ? null : pd + (Date.now() - Date.parse(j.dateAdded)) / 864e5;
+}
 function ageChip(j){
-  const a = trueAgeDays(j); if (a === null) return '';
+  const a = trueAgeDays(j);
+  if (a === null) {
+    const p = postedAgeNow(j); if (p === null) return '';
+    const d = Math.round(p), col = p <= 2 ? 'var(--green)' : p <= 7 ? 'var(--amber)' : 'inherit';
+    return `<span class="chip ch-src" style="color:${col}" title="From the posting's own date (${j.posted})">${d < 1 ? 'new today' : '~'+d+'d old'}</span>`;
+  }
   const d = Math.round(a), pd = postedDays(j.posted), repost = pd !== null && a - pd > 3;
   const col = a <= 2 ? 'var(--green)' : a <= 7 ? 'var(--amber)' : 'inherit';
   const tip = 'Estimated from the LinkedIn job ID' + (j.posted ? '. LinkedIn showed: posted ' + j.posted : '');
@@ -434,7 +446,7 @@ function applicantsChip(j){
   else if ((m = a.match(/over (\d+)/i))) t = m[1] + '+ applicants';
   return `<span class="chip ch-src" title="When the job was scraped">${t}</span>`;
 }
-function sortAge(j){ const a = trueAgeDays(j); return a !== null ? a : (Date.now() - Date.parse(j.dateAdded)) / 864e5; }
+function sortAge(j){ const a = trueAgeDays(j); if (a !== null) return a; const p = postedAgeNow(j); return p !== null ? p : (Date.now() - Date.parse(j.dateAdded)) / 864e5; }
 
 function altKey(j){ return normCompany(j.company)+'|'+normTitle(j.title); }
 function dismissJob(j){
