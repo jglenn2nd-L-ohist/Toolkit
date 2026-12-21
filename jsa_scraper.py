@@ -123,9 +123,15 @@ def decode_body(payload):
         if data:
             try:
                 raw = base64.urlsafe_b64decode(data + '==')
-                try:
-                    decoded = quopri.decodestring(raw).decode('utf-8', errors='replace')
-                except Exception:
+                # 12-21: Gmail already undoes the email's transfer encoding. Decoding again turned
+                # 'jk=9626fc...' into garbage (=96 read as a byte), wiping Indeed/Glassdoor job IDs.
+                # Only decode if the text is still visibly quoted-printable.
+                if re.search(rb'=3D|=\r?\n', raw):
+                    try:
+                        decoded = quopri.decodestring(raw).decode('utf-8', errors='replace')
+                    except Exception:
+                        decoded = raw.decode('utf-8', errors='replace')
+                else:
                     decoded = raw.decode('utf-8', errors='replace')
                 if 'html' in mime:
                     html_parts.append(decoded)
@@ -142,7 +148,7 @@ def extract_jobs_from_email(body_html, body_text, subject):
     jobs = []
 
     # Build anchor pairs: (url, anchor_text)
-    anchor_pairs, anchor_ends = [], []
+    anchor_pairs, anchor_ends, anchor_toks = [], [], []
     for m in re.finditer(r'<a\s([^>]+)>(.*?)</a>', body_html, re.DOTALL):
         attrs, inner = m.group(1), m.group(2)
         href_m = re.search(r'href=["\']([^"\'<>]+)["\']', attrs)
@@ -164,6 +170,8 @@ def extract_jobs_from_email(body_html, body_text, subject):
         text = re.sub(r'\s+', ' ', text).strip()
         anchor_pairs.append((href, text))
         anchor_ends.append(m.end())
+        anchor_toks.append([re.sub(r'\s+', ' ', t).strip()
+                            for t in htmlmod.unescape(re.sub(r'<[^>]+>', '|', inner)).split('|') if t.strip()])
 
     seen_urls, seen_alts = set(), set()
 
@@ -300,6 +308,21 @@ def extract_jobs_from_email(body_html, body_text, subject):
         if not re.search(r'analyst|analytics|intelligence', title, re.I):
             continue
 
+        # Glassdoor: the whole card sits inside the link as separate pieces:
+        # Company | [3.7 ★] | Title | City, ST | $salary | [Easy Apply] | 2d
+        if 'glassdoor.com' in href:
+            gt = [t for t in anchor_toks[i] if not re.fullmatch(r'[\d.]+\s*[★\u2605]?', t)]
+            if len(gt) >= 3 and re.search(r',\s*[A-Z]{2}\b|remote|united states', gt[2], re.I):
+                company, title, location, salary = gt[0], gt[1], gt[2], ''
+                for t in gt[3:]:
+                    if '$' in t and not salary:
+                        salary = t
+                        if not re.search(r'\d\s*[kK]', t) and re.search(r'\$\s?\d{1,3}(\.\d+)?\b(?!,)', t):
+                            salary = t + ' /hr'   # Glassdoor shows hourly pay as a bare '$50'
+                    mm = re.fullmatch(r'(\d+)\s*([dh])', t)
+                    if mm:
+                        posted = 'today' if mm.group(2) == 'h' else f'{mm.group(1)} days ago'
+
         alt_key = (company + '|' + title).lower().strip()   # was title only: dropped same-titled jobs
         if alt_key in seen_alts:
             continue
@@ -358,6 +381,9 @@ def main():
 
     since = (datetime.fromisoformat(last_run.replace('Z', '+00:00')) if last_run
              else datetime.now(timezone.utc) - timedelta(days=30))
+    # 12-21: always re-read the last 3 days. Emails already handled are skipped as 'known', and this
+    # recovers anything a failed or buggy run missed (e.g. the Indeed alerts lost to the decode bug).
+    since = min(since, datetime.now(timezone.utc) - timedelta(days=3))
     after_date = since.strftime('%Y/%m/%d')
     print(f"Searching emails after: {after_date}")
 
