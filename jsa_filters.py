@@ -15,7 +15,7 @@ evaluate() never silently drops anything. Every decision carries reason codes.
 
 import re
 
-FILTER_VERSION = '2026-12-01.1'   # bump when rules change; stamped on every record
+FILTER_VERSION = '2026-12-28.1'   # bump when rules change; stamped on every record
 
 # ── WHERE YOU CAN WORK ────────────────────────────────────
 ALLOWED_STATES = {'GA', 'FL', 'NC', 'SC'}
@@ -149,11 +149,16 @@ RESIDENCY_TRIGGERS = (
 # (e.g. 'Columbia, MD'). Some are remote-anywhere with an HQ label; most in practice are
 # state-restricted or hybrid. 'reject' keeps your feed clean (rejects file is the audit trail);
 # 'review' surfaces them for your call.
-REMOTE_OUT_OF_AREA_POLICY = 'reject'
+REMOTE_OUT_OF_AREA_POLICY = 'review'
 
-SALARY_FLOOR = 60000   # annual; only applied when a salary is actually posted
+SALARY_FLOOR = 50000   # annual; only applied when a salary is actually posted
 
 COMPANY_BLOCK = []   # lowercase substrings; empty on purpose — add only after evidence
+
+# ── MIND-ALTERING PRODUCTS (excluded at your request) ─────
+DRUG_COMPANY = (r'\b(cannabis|marijuana|dispensary|dispensaries|hemp|cbd|thc|tobacco|vape|vaping|'
+                r'nicotine|brewing|brewery|breweries|distill\w*|spirits|winery|wineries|liquor|'
+                r'jeeter|dreamfields)\b')
 
 # ── HEALTHCARE (10-09: excluded at your request) ──────────
 # Checked against company name and title only. The JD body is NOT checked, because
@@ -177,10 +182,10 @@ HEALTHCARE_TITLE = (r'\b(healthcare|health care|clinical|medical|patient|hospita
                     r'provider data|nurse|nursing)\b')
 
 # ── STAFFING AGENCIES (10-09) ─────────────────────────────
-# A staffing-agency posting passes only when the JOB is in the Atlanta metro.
-# Remote and other-city staffing postings are rejected.
-# Set to 'remote_only' to reject only remote staffing postings and keep other cities.
-STAFFING_POLICY = 'atlanta_only'
+# A staffing-agency posting passes when the job is remote or in the Atlanta metro.
+# Agency roles that would require moving are rejected.
+# Other settings: 'atlanta_only', 'remote_only'.
+STAFFING_POLICY = 'no_relocation'
 STAFFING_NAMES = [
     'robert half', 'kforce', 'insight global', 'teksystems', 'tek systems', 'aerotek', 'actalent',
     'randstad', 'adecco', 'manpower', 'experis', 'kelly services', 'apex systems', 'motion recruitment',
@@ -289,27 +294,50 @@ def _residency_check(jd):
         if re.search(RESIDENCY_TRIGGERS, sent, re.I):
             # state lists often follow on the next line/bullet
             states = _states_in(' '.join(sents[i:i + 2]))
+            if re.search(r'\bGA\b', ' '.join(sents[i:i + 2])):
+                return None                  # bare 'GA' in a list, e.g. 'in GA, FL'
             if not states:
                 continue
-            if states & ALLOWED_STATES:
-                return None                  # restriction exists but includes you
+            if 'GA' in states:
+                return None                  # restriction exists but includes Georgia
             return 'residency_restricted:' + ','.join(sorted(states))
     return None
 
 
-def _salary_low(s):
+def _state_only_label(location):
+    '''True for labels like 'Florida (Remote)' or 'Remote, TX': a state and no city.'''
+    states = _states_in(location or '')
+    if not states or 'GA' in states:
+        return False
+    rest = (location or '').lower()
+    for name, code in STATE_NAMES.items():
+        if code in states:
+            rest = re.sub(r'\b' + name + r'\b', ' ', rest)
+    for code in states:
+        rest = re.sub(r'\b' + code.lower() + r'\b', ' ', rest)
+    rest = re.sub(r'\b(remote|united states|usa|us|only|in|or|and)\b', ' ', rest)
+    return not re.search(r'[a-z]', rest)
+
+
+def _salary_top(s):
+    '''Highest annual figure in a posted salary. None if absent or open-ended.'''
     if not s:
         return None
-    t = s.lower().replace(',', '').replace('$', '')
-    nums = re.findall(r'\d+\.?\d*', t)
+    t = s.lower().replace(',', '')
+    nums = re.findall(r'(\d+\.?\d*)\s*(k\b)?', t)
     if not nums:
         return None
-    low = float(nums[0])
-    if re.search(r'\d\s*k\b', t):
-        low *= 1000
-    if '/hr' in t or 'hour' in t:
-        low *= 2080
-    return low
+    if re.search(r'\+|\b(from|starting|minimum|at least)\b', t) and len(nums) == 1:
+        return None                      # '$45K+' has no stated top
+    any_k = any(k for _, k in nums)
+    top = max(float(n) * (1000 if (k or (any_k and float(n) < 1000)) else 1) for n, k in nums)
+    if re.search(r'/\s*hr\b|hour', t):
+        top *= 2080
+    elif re.search(r'/\s*wk\b|week', t):
+        top *= 52
+    elif re.search(r'/\s*mo\b|month', t):
+        top *= 12
+    return top
 
 
 # ── MAIN ENTRY POINT ──────────────────────────────────────
@@ -339,14 +367,16 @@ def evaluate(job, jd_text=None):
             else:
                 reject.append('title_not_target')
 
-    # 1b. Salary (only when posted)
-    low = _salary_low(job.get('salary'))
-    if low is not None and low < SALARY_FLOOR:
-        reject.append(f'salary_below_floor:{int(low)}')
+    # 1b. Salary (only when posted): reject only if the TOP of the range misses the floor
+    top = _salary_top(job.get('salary'))
+    if top is not None and top < SALARY_FLOOR:
+        reject.append(f'salary_below_floor:{int(top)}')
 
     # 2. Company
     if any(c in company for c in COMPANY_BLOCK):
         reject.append('company_blocked')
+    if re.search(DRUG_COMPANY, _norm_co(job.get('company'))):
+        reject.append('mind_altering_products')
     hc = is_healthcare(job.get('company'), title)
     if hc:
         reject.append('healthcare:' + hc)
@@ -357,8 +387,21 @@ def evaluate(job, jd_text=None):
         m = re.search(r'[A-Z][a-zA-Z .]+,\s*[A-Z]{2}\b', title)   # e.g. 'Data Analyst 2 - Minnetonka, MN'
         if m and _states_in(m.group(0)):
             loc_class, detail = classify_location(m.group(0))
+    # Remote roles: you do not relocate for them, so only a non-Georgia residency rule matters
+    where = f"{tl} {(job.get('location') or '').lower()}"
+    in_person = re.search(r'\b(hybrid|on-?site|in[- ]office)\b', where)
+    says_remote = not in_person and (loc_class == 'us_remote' or 'remote' in where)
+
+    if says_remote and loc_class != 'foreign' and _state_only_label(job.get('location')):
+        reject.append('remote_state_restricted:' + ','.join(sorted(_states_in(job.get('location')))))
+
     if loc_class == 'foreign':
         reject.append('foreign:' + detail)
+    elif says_remote:
+        if jd_text is None and loc_class != 'allowed':
+            review.append('remote_unverified')
+        elif loc_class == 'unknown':
+            review.append('location_unknown')
     elif loc_class == 'out_of_area':
         if job.get('remote_search') and REMOTE_OUT_OF_AREA_POLICY == 'review' \
                 and not (jd_text and _residency_check(jd_text)):
@@ -367,13 +410,19 @@ def evaluate(job, jd_text=None):
             reject.append('out_of_area:' + detail)
     elif loc_class == 'unknown':
         review.append('location_unknown')
-    elif loc_class == 'us_remote' and jd_text is None:
-        review.append('remote_unverified')
 
-    # 3b. Staffing agencies: only Atlanta-metro jobs survive
-    if is_staffing(job.get('company')):
-        remote = loc_class in ('us_remote', 'unknown') or job.get('remote_search') or 'remote' in tl
-        if STAFFING_POLICY == 'atlanta_only' and not in_atlanta_metro(job.get('location')):
+    # 3b. Staffing agencies: remote is fine anywhere; hybrid or on-site must be metro Atlanta
+    if is_staffing(job.get('company')) and not in_atlanta_metro(job.get('location')):
+        where = f"{tl} {(job.get('location') or '').lower()}"
+        in_person = re.search(r'\b(hybrid|on-?site|in[- ]office)\b', where)
+        remote = not in_person and (loc_class in ('us_remote', 'unknown')
+                                    or job.get('remote_search') or 'remote' in where)
+        if STAFFING_POLICY == 'no_relocation':
+            if not remote:
+                reject.append('staffing_needs_relocation')
+            elif jd_text and re.search(r'\b(hybrid|on-?site|in[- ]office)\b', jd_text, re.I):
+                review.append('staffing_check_remote')
+        elif STAFFING_POLICY == 'atlanta_only':
             reject.append('staffing_outside_atlanta')
         elif STAFFING_POLICY == 'remote_only' and remote:
             reject.append('staffing_remote')
@@ -383,7 +432,10 @@ def evaluate(job, jd_text=None):
         for code, pat in JD_REJECT.items():
             if re.search(pat, jd_text, re.I):
                 reject.append(code)
-        if loc_class in ('us_remote', 'unknown'):
+        remote_role = says_remote or loc_class == 'unknown' or (
+            job.get('remote_search') and not in_person
+            and not re.search(r'\b(hybrid|on-?site|in[- ]office)\b', jd_text, re.I))
+        if remote_role:
             r = _residency_check(jd_text)
             if r:
                 reject.append(r)
